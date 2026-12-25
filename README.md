@@ -1,4 +1,4 @@
-# Sutradhar
+# Setuloom
 
 A curriculum loom for teachers. Plain HTML, CSS and JavaScript: no build step, no server, no AI service.
 

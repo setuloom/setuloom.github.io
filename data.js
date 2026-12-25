@@ -1,5 +1,5 @@
-/* Sutradhar: syllabus data. Periods and marks for Class 12 Physics follow the CBSE 2026-27 course structure (160 periods, 70 marks).
-   CBSE gives periods per unit; the split inside a unit, and every "needs" link, is Sutradhar's own and can be edited. */
+/* Setuloom: syllabus data. Periods and marks for Class 12 Physics follow the CBSE 2026-27 course structure (160 periods, 70 marks).
+   CBSE gives periods per unit; the split inside a unit, and every "needs" link, is Setuloom's own and can be edited. */
 (function(G){
 const U=[
  {k:"prior",n:"Class 11 roots",c:"#cfc8b4"},

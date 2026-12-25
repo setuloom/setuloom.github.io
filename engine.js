@@ -1,4 +1,4 @@
-/* Sutradhar engine. No libraries, no network, no DOM: the same file runs in the page and in Node (see stress.js). */
+/* Setuloom engine. No libraries, no network, no DOM: the same file runs in the page and in Node (see stress.js). */
 (function(G){
 const DAY=864e5, P0={h0:30,gain:1,imp:.3,fix:.6,floor:.2,cost:.1,rev:10,cap:400,mix:.5,priorH:60,priorAge:120};
 const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
