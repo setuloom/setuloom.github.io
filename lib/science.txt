@@ -1,0 +1,194 @@
+@S6|6|Science|Curiosity
+#Doing science
+The world of science||Science begins with;a question;an answer;a machine;a rule|A torch won't light. Design the fewest tests to find out why=>Swap the cell, then the bulb, then check the switch, changing one thing at a time
+#Living world
+Diversity in living things||Plants with parallel leaf veins usually have;fibrous roots;tap roots;no roots;thorny stems|Coriander has net-like veins. Predict its roots and seed=>A tap root and two seed leaves, as in other dicots
+Mindful eating|2|Vitamin C deficiency causes;scurvy;night blindness;rickets;goitre|Why can someone eat plenty of food and still be malnourished?=>Energy may be enough while vitamins, minerals or protein are missing
+#Matter and materials
+Magnets||Like poles of two magnets;repel;attract;do nothing;melt|You have two identical iron bars, one a magnet. With no other tools, which is it?=>Touch one end to the other's middle. Only the magnet's end attracts strongly there
+#Motion
+Length and motion|M6.7|A child on a swing shows;oscillatory motion;linear motion;circular motion;no motion|Measure the thickness of one page using a ruler=>Measure 100 pages together and divide by 100
+#Matter and materials
+Materials around us|1|A material you can see through clearly is;transparent;opaque;translucent;lustrous|An object of mass 60 g and volume 80 cm³ is put in water. Does it float?=>Yes. Its density is 0.75 g/cm³, less than water's 1
+Temperature||Normal human body temperature is about;37 °C;27 °C;47 °C;98 °C|At what reading do the Celsius and Fahrenheit scales agree?=>−40
+States of water|7|Water vapour turning into liquid is;condensation;evaporation;melting;freezing|Why does a clay pot cool water better on a dry day?=>Dry air lets more water evaporate from the pot, and evaporation takes away heat
+Separation|6 8|Salt is recovered from sea water by;evaporation;filtration;sieving;handpicking|Separate a mix of sand, salt and iron filings=>Magnet for iron, add water and filter for sand, evaporate for salt
+#Living world
+Living creatures|2|Which is a feature of all living things?;they respire;they walk;they are green;they have bones|A candle flame moves, grows and uses oxygen. Why is it not alive?=>It has no cells, does not reproduce by itself with inheritance, and does not respond to stay alive
+#Earth and sky
+Nature's treasures|8 10|Which is a non-renewable resource?;coal;sunlight;wind;tides|Is fresh water renewable? Argue both sides=>The water cycle refills it, but groundwater used faster than it refills behaves as non-renewable
+Beyond Earth|1|The planet nearest the Sun is;Mercury;Venus;Mars;Earth|Why is the Pole Star nearly still in the night sky?=>It lies almost along the line of Earth's axis
+@S7|7|Science|Curiosity
+#Doing science
+Evolving science|S6.1|A fair test changes;one thing at a time;everything together;nothing;the question|Plants near a window grew taller. Give two rival explanations=>More light or more warmth. Test each with the other held equal
+#Matter
+Acids, bases and neutral|S6.9|Blue litmus turns red in;an acid;a base;pure water;salt water|Ant stings are acidic. Why does baking soda help?=>It is a mild base and neutralises formic acid
+#Physical world
+Electric circuits|S6.6|A bulb glows only if the circuit is;closed;open;broken;wet|Two switches must each turn the same stair light on or off. How is this wired?=>With two two-way switches joined by two wires
+#Matter
+Metals and non-metals|S6.6|A property of most metals is that they are;malleable;brittle;dull;poor conductors|Iron rusts but Delhi's iron pillar barely does. Why?=>Its high phosphorus helped form a protective film
+Physical and chemical changes|4 S6.8|Which is a chemical change?;rusting;melting ice;tearing paper;dissolving sugar|Is burning a candle a physical or chemical change?=>Both. Wax melts and also burns to new substances
+#Living world
+Adolescence|S6.3|The start of physical changes towards adulthood is;puberty;infancy;old age;digestion|Why do some teenagers need more iron than younger children?=>Growth adds blood volume, and menstruation loses iron
+#Physical world
+Heat transfer|S6.7|Heat reaches us from the Sun by;radiation;conduction;convection;contact|Why does a sea breeze blow by day?=>Land heats faster, air over it rises, and cooler sea air moves in
+Time and motion|S6.5 M7.3|Speed equals;distance ÷ time;time ÷ distance;distance × time;distance + time|You go at 40 km/h and return at 60 km/h. What is your average speed?=>48 km/h, not 50, because more time is spent going slowly
+#Living world
+Life processes in animals|S6.10 S6.3|Most digestion and absorption happens in the;small intestine;mouth;stomach;large intestine|A cow cannot digest grass alone. What helps it?=>Microbes in its rumen break down cellulose
+Life processes in plants|S6.2 S6.10|Photosynthesis releases;oxygen;carbon dioxide;nitrogen;hydrogen|A plant is kept in the dark for two days, then one leaf is half covered in sun. What does iodine show?=>Only the uncovered half turns blue-black, as it alone makes starch
+#Physical world
+Light and shadows|S6.6|Light travels in;straight lines;curves;circles;zigzags|A pinhole camera makes an upside-down image. Why?=>Straight rays from top and bottom cross at the hole
+Earth, Moon and Sun|S6.12 11|A solar eclipse happens when;the Moon is between Sun and Earth;Earth is between Sun and Moon;the Sun moves;it is full moon|Why is there no eclipse every new moon?=>The Moon's orbit is tilted about 5° to Earth's orbit
+@S8|8|Science|Curiosity
+#Doing science
+The investigative world|S7.1|A guess that can be tested is a;hypothesis;fact;law;result|A medicine works in 7 of 10 people. What else must you know?=>How many of a similar group recover without it
+#Living world
+The invisible living world|S7.10 S7.9|Curd forms from milk by the action of;Lactobacillus;a virus;algae;Amoeba|One bacterium divides every 20 minutes. How many after 5 hours?=>2¹⁵ = 32,768
+Health|2 S7.6|Vaccines protect by training the;immune system;lungs;muscles;skin|If each patient infects 4 people, what share must be immune to stop spread?=>75%, from 1 − 1/4
+#Physical world
+Magnetic and heating effects|S7.3 S6.4|An electric iron works by the;heating effect;magnetic effect;chemical effect;light effect|How would you make an electromagnet lift more?=>More turns, more current, and a soft iron core
+Forces|S7.8|The unit of force is the;newton;joule;pascal;metre|A 1 kg mass hangs from a spring balance reading 10 N. It is half lowered into water and reads 6 N. What pushes up?=>The water, with an upthrust of 4 N
+Pressure and storms|5 S7.7|Pressure equals;force ÷ area;force × area;area ÷ force;force + area|Why can you lie on a bed of nails but not on one nail?=>Many nails share your weight, so the pressure at each is small
+#Matter
+Particles of matter|S6.8 S7.7|Particles are closest together in most;solids;liquids;gases;vapours|50 mL of alcohol and 50 mL of water make about 96 mL. Why?=>Smaller particles fit into gaps between the others
+Elements, compounds, mixtures|7 S7.5|Water is a;compound;mixture;element;solution|Air is a mixture. Give evidence it is not a compound=>Its composition varies and its parts separate by cooling alone
+Solutions|8|Most solids dissolve better in water that is;hotter;colder;still;salty|36 g of salt dissolves in 100 g water. What is the mass percentage?=>26.5%, from 36 ÷ 136
+#Physical world
+Mirrors and lenses|S7.11|A mirror that makes a small upright image of traffic is;convex;concave;plane;broken|How tall must a plane mirror be for you to see your whole body?=>Half your height
+#Earth and sky
+Keeping time with the skies|S7.12|The Moon goes from full moon to full moon in about;29.5 days;24 hours;365 days;15 days|A lunar year is about 354 days. How do lunisolar calendars keep pace with seasons?=>They add a month about every three years, the adhika maasa
+#Living world
+How nature works in harmony|S7.10 2|Animals that eat only plants are;herbivores;carnivores;decomposers;producers|Tigers vanish from a forest. Trace what follows=>Deer increase, overgraze, saplings fail, soil erodes and streams silt up
+#Earth and sky
+Our home, Earth|12 S6.11|The layer that absorbs harmful UV is;ozone;nitrogen;the crust;clouds|Mars also has carbon dioxide. Why is it so cold?=>Its atmosphere is far too thin to trap much heat, and it is farther away
+@S9|9|Science|Exploration
+#Doing science
+Entering secondary science|S8.1|A scientific model is;a useful simplification;always exact;only a toy;a guess with no use|Estimate how many heartbeats a person has in 70 years=>About 2.6 billion, at 70 a minute
+#Living world
+The cell|S8.2|The powerhouse of the cell is the;mitochondrion;nucleus;ribosome;vacuole|A raw potato cup of sugar solution stands in water. The level inside rises. Why?=>Osmosis draws water in through living cells. A boiled potato would not do it
+Tissues|2|Water in plants is carried by;xylem;phloem;epidermis;cork|Why does removing a ring of bark kill a tree slowly?=>It cuts the phloem, so roots starve while xylem still lifts water
+#Physical world
+Motion|S7.8 M9.1 M9.2|The slope of a velocity-time graph gives;acceleration;distance;speed;force|A car brakes from 20 m/s to rest in 50 m. Find its deceleration=>4 m/s², from v² = u² + 2as
+#Matter
+Mixtures and separation|S8.9 S8.8|Chromatography separates;dyes in ink;iron from sand;salt from water;cream from milk|How do you separate two miscible liquids with boiling points 78 °C and 100 °C?=>Fractional distillation
+#Physical world
+Force and motion|4 S8.5|F = ma is Newton's;second law;first law;third law;law of gravity|A 2 kg gun fires a 20 g bullet at 300 m/s. Find the recoil speed=>3 m/s, from momentum conservation
+Work, energy, machines|6|Kinetic energy equals;½mv²;mv;mgh;Fv|A ball falls from 20 m. How fast does it land? Take g = 10=>20 m/s, from mgh = ½mv²
+#Matter
+Inside the atom|S8.7|The nucleus contains;protons and neutrons;electrons only;protons only;ions|Chlorine is 75% Cl-35 and 25% Cl-37. Find its average mass=>35.5 u
+Atomic foundations of matter|8 S8.8|The formula of calcium chloride is;CaCl₂;CaCl;Ca₂Cl;CaCl₃|How many molecules are in 9 g of water?=>3.011 × 10²³, which is half a mole
+#Physical world
+Sound|4 S8.7|Sound cannot travel through;a vacuum;water;steel;air|A clap echoes back in 0.5 s. How far is the wall if sound moves at 340 m/s?=>85 m
+#Living world
+Reproduction|2 S7.6|Hydra commonly reproduces by;budding;spores;binary fission;seeds|Why do farmers clone banana plants, and what is the risk?=>Clones are uniform and seedless, but one disease can wipe out all of them
+Diversity and classification|2 S6.2|The five-kingdom system was proposed by;Whittaker;Darwin;Mendel;Linnaeus|Is a bat closer to a bird or a whale?=>A whale. Both are mammals, and wings evolved separately
+#Earth and sky
+Earth as a system|S8.13 S8.12|Plants take nitrogen mainly as;nitrates;nitrogen gas;ammonia gas;protein|Burning wood and burning coal both release CO₂. Why does coal matter more?=>Wood's carbon left the air recently, coal's was locked away for millions of years
+@S10|10|Science|NCERT Science
+#Chemistry
+Chemical reactions|S9.9 S8.8|Rusting of iron is an example of;oxidation;reduction only;neutralisation;melting|Balance Fe + H₂O → Fe₃O₄ + H₂=>3Fe + 4H₂O → Fe₃O₄ + 4H₂
+Acids, bases and salts|1 S7.2|A solution of pH 3 is;acidic;basic;neutral;pure water|How many times more acidic is pH 2 than pH 5?=>1000 times in hydrogen ion concentration
+Metals and non-metals|1 S7.4 S9.8|The most reactive metal here is;potassium;iron;copper;gold|Why is aluminium not extracted by heating its oxide with carbon?=>Aluminium holds oxygen more strongly than carbon does, so electrolysis is needed
+Carbon and its compounds|S9.9 S9.8|Carbon forms four bonds by;sharing electrons;losing four;gaining four;none of these|How many structural isomers has pentane, C₅H₁₂?=>3
+#Biology
+Life processes|S9.3 S9.2|The functional unit of the kidney is the;nephron;neuron;alveolus;villus|Why does a double circulation suit warm-blooded animals?=>It keeps oxygen-rich and oxygen-poor blood apart, giving a high energy supply
+Control and coordination|5|The gap between two neurons is a;synapse;axon;dendrite;reflex|Explain how a shoot bends towards light=>Auxin gathers on the shaded side, whose cells lengthen more
+How organisms reproduce|S9.11|In flowers, pollen lands on the;stigma;anther;ovary;sepal|Why must gametes have half the usual chromosomes?=>So that fusion restores the number and keeps it constant each generation
+Heredity|7|A cross Tt × Tt gives tall and short plants in ratio;3 : 1;1 : 1;1 : 3;9 : 7|Cross RrYy with rryy. What ratio of types results?=>1 : 1 : 1 : 1
+#Physics
+Light|S8.10 M10.6|A concave mirror of focal length 10 cm has radius;20 cm;5 cm;10 cm;40 cm|An object is 30 cm from a convex lens of focal length 20 cm. Where is the image?=>60 cm on the other side, twice as large and inverted
+The human eye|9|Short-sightedness is corrected by a;concave lens;convex lens;plane mirror;prism|Why is the sky blue but sunset red?=>Air scatters blue most, and at sunset light crosses more air so blue is lost from the beam
+Electricity|S8.4 S9.8 S9.7|Ohm's law states;V = IR;V = I/R;P = IR;I = VR|Three 6 Ω resistors: what is the least and most resistance they can give?=>2 Ω in parallel, 18 Ω in series
+Magnetic effects of current|11 S8.4|A fuse protects a circuit from;too much current;low voltage;magnetism;cold|A proton moves east in a magnetic field pointing north. Which way is it pushed?=>Upwards, by the left-hand rule
+#Biology
+Our environment|S9.13 S8.12|Energy passed to the next trophic level is about;10%;50%;90%;100%|10,000 J is in grass. How much reaches a snake that eats frogs that eat grasshoppers?=>10 J, after three transfers
+@P11|11|Physics|NCERT Physics
+#Mechanics
+Units and measurement|M9.9 S9.4|The dimensions of force are;MLT⁻²;MLT⁻¹;ML²T⁻²;MT⁻²|A pendulum's period depends on length and g. Use dimensions to find how=>T ∝ √(l/g)
+Motion in a straight line|S9.4 M11.12|A body thrown up has acceleration at the top of;g downwards;zero;g upwards;2g|A stone falls and covers 25 m in its last second. Take g = 10. From what height?=>45 m, falling for 3 s
+Motion in a plane|2 M11.3|A projectile goes farthest at an angle of;45°;30°;60°;90°|At what angle does a projectile's range equal its greatest height?=>tan θ = 4, about 76°
+Laws of motion|3 S9.6|Action and reaction act on;different bodies;the same body;no body;heavy bodies only|A 60 kg person stands on a scale in a lift accelerating down at 2 m/s². Take g = 10. What does it read?=>480 N
+Work, energy and power|4 S9.7|Work done by a force at 90° to motion is;zero;maximum;negative;infinite|From what least height must a block slide to loop a circle of radius R, without friction?=>5R/2
+Rotational motion|5 3|The moment of inertia of a ring about its axis is;MR²;MR²/2;2MR²/5;MR²/4|A ring, a disc and a solid sphere roll down the same slope. Which wins?=>The sphere, as it has the smallest I/MR²
+Gravitation|4 5|Escape velocity from Earth is about;11.2 km/s;7.9 km/s;3 km/s;30 km/s|At what height is g one quarter of its surface value?=>One Earth radius above the surface
+#Properties of matter
+Mechanical properties of solids|4|Stress divided by strain is;elastic modulus;force;density;energy|A wire stretches 1 mm. A wire of the same metal, twice as long and half as wide, carries the same load. How much does it stretch?=>8 mm
+Mechanical properties of fluids|5 S8.6|Bernoulli's principle is conservation of;energy;mass;charge;momentum only|Eight equal drops falling at 5 cm/s merge. What is the new terminal speed?=>20 cm/s, as speed grows with radius squared and the radius doubles
+#Heat
+Thermal properties|S7.7|Heat needed per kg per degree is;specific heat;latent heat;conductivity;temperature|Two rods of equal size, conductivities K and 2K, join end to end between 100 °C and 0 °C, K at the hot end. Find the joint temperature=>33.3 °C
+Thermodynamics|10 5|In an isothermal process, what stays constant?;temperature;pressure;volume;heat|A Carnot engine runs between 500 K and 300 K. Find its efficiency=>40%
+Kinetic theory|11|Average kinetic energy of gas molecules depends on;temperature;pressure only;volume only;colour|By what factor does rms speed change if absolute temperature is quadrupled?=>It doubles
+#Waves
+Oscillations|5 M11.3|In SHM, acceleration is proportional to;displacement;velocity;time;amplitude squared|A spring is cut into two equal halves. How does the period with the same mass change?=>It becomes T/√2, as each half is twice as stiff
+Waves|13 S9.10|Two waves with frequencies 256 and 260 Hz give beats of;4 Hz;516 Hz;2 Hz;258 Hz|An open pipe's lowest note is 300 Hz. One end is closed. What is it now?=>150 Hz
+@C11|11|Chemistry|NCERT Chemistry
+#Physical
+Basic concepts|S9.9 M9.3|One mole contains;6.022 × 10²³ particles;22.4 particles;10²³ grams;12 atoms|10 g of H₂ burns with 64 g of O₂. How much water forms?=>72 g. Oxygen runs out first
+Structure of the atom|1 S9.8|The number of orbitals in a d subshell is;5;3;7;10|How many spectral lines can appear as electrons fall from n = 4 to n = 1?=>6
+#Inorganic
+Periodic properties|2|Down a group, atomic radius;increases;decreases;stays the same;becomes zero|Why is nitrogen's first ionisation enthalpy above oxygen's?=>Its half-filled p subshell is stable, and oxygen has a repelling paired electron
+Chemical bonding|3 2|The shape of methane is;tetrahedral;planar;linear;pyramidal|Find the shape and hybridisation of XeF₄=>Square planar, sp³d²
+#Physical
+Thermodynamics|1|A reaction is spontaneous when ΔG is;negative;positive;zero;large|ΔH = 30 kJ and ΔS = 100 J/K. Above what temperature is the reaction spontaneous?=>300 K
+Equilibrium|5 S10.2|Adding a catalyst changes the equilibrium constant;not at all;upwards;downwards;to one|Find the pH of 10⁻⁸ M HCl=>About 6.98. Water's own ions cannot be ignored
+Redox reactions|S10.1 2|In KMnO₄, manganese has oxidation number;+7;+5;+2;+4|How many electrons does one MnO₄⁻ gain in acid?=>5, going to Mn²⁺
+#Organic
+Organic basics|4 S10.4|The most stable carbocation is;tertiary;secondary;primary;methyl|Why is phenol more acidic than ethanol?=>Resonance spreads the negative charge of phenoxide over the ring
+Hydrocarbons|8|Benzene mainly undergoes;electrophilic substitution;addition;elimination;hydrolysis|What forms when HBr adds to propene with peroxide, and why?=>1-bromopropane. A radical path adds Br first to give the stabler radical
+@C12|12|Chemistry|NCERT Chemistry
+#Physical
+Solutions|C11.1 S8.9|Adding salt to water makes its boiling point;higher;lower;unchanged;zero|Which freezes lowest: 0.1 m glucose, NaCl or CaCl₂?=>CaCl₂, with about three particles per unit
+Electrochemistry|C11.7 C11.5|In a galvanic cell, oxidation happens at the;anode;cathode;salt bridge;wire|How much copper is deposited by 9650 C from CuSO₄? Cu = 63.5=>3.175 g
+Chemical kinetics|C11.6 M11.12|The half-life of a first-order reaction;does not depend on concentration;doubles each time;is always 1 s;falls with volume|A first-order reaction is 75% complete in 60 min. Find its half-life=>30 min
+#Inorganic
+d- and f-block elements|C11.3 C11.7|Transition metal ions are often coloured because of;d-d transitions;their mass;nuclear decay;rust|Why is Zn²⁺ colourless but Cu²⁺ blue?=>Zn²⁺ is d¹⁰ with no d-d transition, Cu²⁺ is d⁹
+Coordination compounds|4 C11.4|The coordination number in [Fe(CN)₆]⁴⁻ is;6;4;2;8|Find the spin-only magnetic moment of [Fe(CN)₆]³⁻=>1.73 BM. Strong-field d⁵ leaves one unpaired electron
+#Organic
+Haloalkanes and haloarenes|C11.8 C11.9|SN1 reactions are fastest for;tertiary halides;primary halides;methyl halides;aryl halides|An optically pure secondary halide reacts by SN2. What happens to its configuration?=>It inverts, because attack comes from the back
+Alcohols, phenols, ethers|6|Which reacts fastest with Lucas reagent?;tertiary alcohol;primary alcohol;methanol;ether|Anisole reacts with HI. What are the products?=>Phenol and methyl iodide, as the ring-oxygen bond is stronger
+Aldehydes, ketones, acids|7|Tollens' reagent gives a silver mirror with;aldehydes;ketones;ethers;alkanes|Which aldehydes undergo the Cannizzaro reaction?=>Those with no alpha hydrogen, such as HCHO and benzaldehyde
+Amines|8|In the gas phase, the most basic is;trimethylamine;ammonia;methylamine;aniline|Convert aniline to phenol in two steps=>Diazotise at 0-5 °C, then warm with water
+Biomolecules|8 C11.8|The bond joining amino acids is a;peptide bond;glycosidic bond;hydrogen bond;ionic bond|Sucrose is non-reducing but maltose reduces. Why?=>Sucrose links both anomeric carbons, maltose leaves one free
+@B11|11|Biology|NCERT Biology
+#Diversity
+The living world|S9.12|The basic unit of classification is the;species;genus;family;kingdom|Why do scientists use Latin names instead of common ones?=>One fixed name worldwide avoids local names that overlap or differ
+Biological classification|1|Bacteria belong to kingdom;Monera;Protista;Fungi;Animalia|Where should viruses go in the five kingdoms?=>Nowhere. They lack cells and only reproduce inside hosts
+Plant kingdom|2|Naked seeds are a feature of;gymnosperms;angiosperms;mosses;ferns|Why are mosses called the amphibians of the plant kingdom?=>They live on land but their sperm need water to swim
+Animal kingdom|2|An animal with a notochord is a;chordate;mollusc;arthropod;sponge|Name a mammal that lays eggs and explain why it is still a mammal=>The platypus. It has hair and feeds milk
+#Structure
+Morphology of flowering plants|3|A potato is a modified;stem;root;leaf;flower|Is a cashew apple a true fruit?=>No. It is a swollen flower stalk. The nut is the fruit
+Anatomy of flowering plants|5 S9.3|Annual rings form from activity of the;cambium;xylem only;pith;epidermis|How do you tell a monocot stem from a dicot stem in section?=>Monocot bundles are scattered and closed, dicot bundles form a ring and are open
+Structural organisation in animals|4 S9.3|Tendons join;muscle to bone;bone to bone;skin to bone;nerve to muscle|A frog has a three-chambered heart. How does it manage with mixed blood?=>It also absorbs oxygen through its moist skin
+#Cell
+The cell|S9.2|Ribosomes make;proteins;lipids;starch;DNA|Give two pieces of evidence that mitochondria were once bacteria=>They have circular DNA and 70S ribosomes, and divide on their own
+Biomolecules|8|Enzymes speed reactions by lowering;activation energy;temperature;pH;product|A competitive inhibitor is added. What happens to Vmax and Km?=>Vmax is unchanged and Km rises
+Cell cycle and division|8|DNA is copied in the;S phase;G1 phase;M phase;G2 phase|A cell has 2n = 8. How many different gametes from independent assortment alone?=>16, from 2⁴
+#Plant physiology
+Photosynthesis|9 S10.5|Oxygen from photosynthesis comes from;water;carbon dioxide;glucose;air|Why do C4 plants do better in hot, dry places?=>They concentrate CO₂ around RuBisCO, which cuts photorespiration
+Respiration in plants|9 11|Glycolysis takes place in the;cytoplasm;mitochondrial matrix;nucleus;chloroplast|Find the respiratory quotient of tripalmitin, 2C₅₁H₉₈O₆ + 145O₂ → 102CO₂ + 98H₂O=>About 0.7, from 102/145
+Plant growth|10 6|The gas that ripens fruit is;ethylene;oxygen;nitrogen;methane|A short-day plant gets a flash of red light mid-night. What happens?=>It fails to flower, since it measures unbroken darkness
+#Human physiology
+Breathing|7 S10.5|Most CO₂ in blood travels as;bicarbonate;dissolved gas;carbonic gas;bubbles|Why does the oxygen curve of haemoglobin shift right in hard-working muscle?=>More CO₂, acid and heat make haemoglobin release oxygen more easily
+Body fluids and circulation|14|The heart's natural pacemaker is the;SA node;AV node;aorta;ventricle|Stroke volume is 70 mL and heart rate 72. Find cardiac output=>About 5 L a minute
+Excretion|15|Humans mainly excrete nitrogen as;urea;ammonia;uric acid;nitrate|Why do desert mammals have long loops of Henle?=>A longer loop builds a steeper salt gradient and makes concentrated urine
+Movement|7|Muscle contraction needs the ion;calcium;chloride;iodide;iron|Which band of the sarcomere stays the same length in contraction?=>The A band
+Neural control|8 S10.6|A resting neuron is more negative;inside;outside;at the synapse;nowhere|Why does an impulse jump along a myelinated axon?=>Ions cross only at the nodes of Ranvier, so it moves faster
+Chemical coordination|18|Insulin is made by the;pancreas;liver;thyroid;kidney|Why can a steroid hormone act inside a cell while insulin acts outside?=>Steroids dissolve through the membrane, insulin needs a surface receptor
+@B12|12|Biology|NCERT Biology
+#Reproduction
+Reproduction in flowering plants|B11.5 S10.7|Double fertilisation is a feature of;angiosperms;gymnosperms;ferns;algae|An endosperm cell has 36 chromosomes. How many in a root cell?=>24, since endosperm is 3n
+Human reproduction|B11.10 B11.19|Fertilisation usually happens in the;fallopian tube;uterus;ovary;cervix|What signal keeps the corpus luteum alive in early pregnancy?=>hCG from the early embryo
+Reproductive health|2|A method that also protects from infections is the;condom;pill;copper T;calendar method|What is the difference between IVF and ZIFT?=>IVF is fertilisation in the lab. ZIFT is the transfer of that zygote into the fallopian tube
+#Genetics and evolution
+Inheritance|S10.8 B11.10|A cross of AaBb × AaBb gives the ratio;9 : 3 : 3 : 1;3 : 1;1 : 1;1 : 2 : 1|A colour-blind man marries a woman with no such gene. What are the chances for their children?=>No child is colour-blind, but every daughter is a carrier
+Molecular basis of inheritance|4 B11.9|In DNA, adenine pairs with;thymine;guanine;cytosine;uracil|DNA is 20% cytosine. Find the percentage of adenine=>30%
+Evolution|5 4|Organs with the same origin but different uses are;homologous;analogous;vestigial;extinct|16% of a population shows a recessive trait. What share are carriers?=>48%. q = 0.4 and 2pq = 0.48
+#Health and biotechnology
+Human health and disease|S8.3 B11.2|Malaria is caused by;Plasmodium;a virus;a bacterium;a fungus|Why does HIV slowly disable the whole immune system?=>It destroys helper T cells, which direct the other cells
+Microbes in human welfare|B11.2|Penicillin comes from a;fungus;virus;plant;insect|What does a high BOD tell you about river water?=>Much organic waste is present, so microbes use up the oxygen
+Biotechnology: principles|5|Restriction enzymes cut;DNA at set sites;proteins;lipids;RNA anywhere|A PCR starts with 1 molecule. How many copies after 10 cycles?=>1024
+Biotechnology: applications|9|Bt cotton resists;bollworms;drought;fungi;frost|How does Bt toxin kill insects but not humans?=>It is activated in alkaline insect guts. Human stomachs are acidic and lack the receptor
+#Ecology
+Organisms and populations|S10.13 M11.5|Growth with limited resources gives a curve shaped like;S;J;U;O|At what population size is logistic growth fastest?=>At half the carrying capacity
+Ecosystem|11|The pyramid of energy is always;upright;inverted;circular;flat|Can a pyramid of biomass be upside down?=>Yes. In the sea, fast-growing phytoplankton support a larger mass of zooplankton
+Biodiversity|11 6|Protecting species in their habitat is;in-situ conservation;ex-situ conservation;cloning;grafting|Area rises 10 times and z = 0.3. How does species number change?=>It about doubles, since 10^0.3 ≈ 2

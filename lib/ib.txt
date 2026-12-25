@@ -1,0 +1,236 @@
+@iM|10|Maths|framework branches|IB|M
+#Number
+Number systems and indices||=M9.3
+Ratio, percentage and rates||=M8.8
+#Algebra
+Algebraic expressions|1|=M9.4
+Linear functions|3|=M9.2
+Simultaneous equations|4|=M10.3
+Quadratics|3|=M10.4
+Sequences|3|=M9.8
+#Geometry and trigonometry
+Congruence and similarity||=M10.6
+Right-triangle trigonometry|8|=M10.8
+Circles|8|=M9.5
+Volume and surface area|8 2|=M9.14
+#Statistics and probability
+Statistics|2|=M9.10
+Probability|2|=M9.7
+@iS|10|Sciences|framework topics|IB|P
+#Physical world
+Motion and forces||=S9.6
+Energy|1|=S9.7
+Waves, sound and light|1|=S9.10
+Electricity|2|=S10.11
+#Matter
+Atoms and the periodic table||=S9.8
+Chemical reactions|5|=S10.1
+Acids and bases|6|=S10.2
+#Living world
+Cells and tissues||=S9.2
+Life systems|8|=S10.5
+Genetics|8|=S10.8
+Ecosystems|8|=S10.13
+@iA|12|Maths AA|Analysis and Approaches|IB|M
+#Number and algebra
+Sequences and series|iM.7|=M11.8
+Exponents and logarithms|iM.1|log₂ 8 equals;3;4;2;16|Solve log₂x + log₂(x − 2) = 3=>x = 4. The other root, −2, is outside the domain
+Binomial theorem and counting|1|=M11.7
+Proof by induction|1|Induction needs a base case and an;inductive step;example;diagram;estimate|Prove that 7ⁿ − 1 is divisible by 6=>True for n = 1. 7ᵏ⁺¹ − 1 = 7(7ᵏ − 1) + 6, and both parts divide by 6
+Complex numbers|iM.6|=M11.4
+#Functions
+Functions and transformations|iM.4 iM.6|The graph of f(x − 3) is f(x) moved;right 3;left 3;up 3;down 3|Find the inverse of f(x) = (2x + 1)/(x − 3)=>f⁻¹(x) = (3x + 1)/(x − 2)
+Polynomials and rational functions|6|=M10.2
+#Geometry and trigonometry
+Trigonometric functions|iM.9 6|=M11.3
+Inverse and further trigonometry|8|=M12.2
+Vectors|8|=M12.10
+Lines and planes in space|10|=M12.11
+#Statistics and probability
+Statistics and correlation|iM.12|=M11.13
+Probability and Bayes|iM.13|=M12.13
+Discrete and binomial distributions|13 3|For a binomial with n = 10, p = 0.5, the mean is;5;10;0.5;2.5|A fair coin is tossed 6 times. What is the chance of exactly 3 heads?=>5/16, from 20/64
+Normal distribution|14|About what share lies within one standard deviation of the mean?;68%;50%;95%;99%|X is normal, mean 50. P(X > 60) = 0.16. Estimate the standard deviation=>About 10
+#Calculus
+Limits and differentiation|6|=M11.12
+Rules and applications of differentiation|16 2|=M12.6
+Integration|17|=M12.7
+Areas and volumes|18|=M12.8
+Differential equations and Maclaurin series|18|=M12.9
+@iI|12|Maths AI|Applications and Interpretation|IB|M
+#Number and algebra
+Approximation and finance|iM.2|=H7.20
+Matrices and eigenvalues|iM.5|=M12.3
+#Functions
+Modelling with functions|iM.4 iM.6|A quantity that doubles every hour is modelled by a function that is;exponential;linear;quadratic;constant|A drink cools from 80° to 50° in a 20° room in 10 min. What is it after 20 min?=>35°. The gap to room temperature halves every 10 minutes
+Logistic and piecewise models|3|=B12.11
+#Geometry and trigonometry
+Trigonometry and bearings|iM.9|=M10.9
+Voronoi diagrams|5|Points on a Voronoi edge are equally far from;two sites;the centre;all sites;no site|Where should a toxic dump go to be farthest from any town?=>At the Voronoi vertex with the largest empty circle
+Graph theory|6|A connected graph with no cycles is a;tree;loop;path only;network|Can you walk every edge once if four vertices have odd degree?=>No. An Euler trail allows at most two odd vertices
+#Statistics and probability
+Statistics and sampling|iM.12|=E11.2
+Correlation and regression|8|=E11.6
+Probability distributions|iM.13|A Poisson distribution has mean 4. Its variance is;4;2;16;8|Calls arrive at 2 a minute. What is the chance of none in a minute?=>e⁻² ≈ 0.135
+Hypothesis testing|10 9|A p-value of 0.02 at the 5% level means;reject the null;accept the null;the null is true;no conclusion|Does p = 0.02 mean a 2% chance that the null is true?=>No. It is the chance of data this extreme if the null were true
+Transition matrices and Markov chains|2 10|Each column of a transition matrix adds to;1;0;the number of states;100|Sunny stays sunny 0.8, rainy turns sunny 0.4. What is the long-run share of sun?=>2/3, from s = 0.8s + 0.4(1 − s)
+#Calculus
+Differentiation and optimisation|3|=M11.12
+Integration and trapezoid rule|13|=M12.8
+@iP|12|Physics|first assessed 2025|IB|P
+#A. Space, time and motion
+Kinematics|iS.1 iM.6|=P11.2
+Forces and momentum|1|=P11.4
+Work, energy and power|2 iS.2|=P11.5
+Rigid body mechanics (HL)|2 3|=P11.6
+Galilean and special relativity (HL)|1|The speed of light in a vacuum is, for all observers;the same;faster ahead;slower behind;zero|A muon at 0.8c has a rest life of 2.2 μs. How long does it last to us?=>3.7 μs, as γ = 5/3
+#B. Particulate nature of matter
+Thermal energy transfers|iS.2|=P11.10
+Greenhouse effect|6|The greenhouse effect works because gases absorb;infrared;visible light;X-rays;radio only|The Sun gives 1360 W/m². With albedo 0.3, what average power per area does Earth absorb?=>238 W/m², from 1360 × 0.7 ÷ 4
+Gas laws|6 2|=P11.12
+Thermodynamics (HL)|8 3|=P11.11
+Current and circuits|iS.4|=P12.kir
+#C. Wave behaviour
+Simple harmonic motion|2 3|=P11.13
+Wave model|11 iS.3|=S9.10
+Wave phenomena|12|=P12.yds
+Standing waves and resonance|13|=P11.14
+Doppler effect|12|A siren moving towards you sounds;higher;lower;the same;silent|A horn of 500 Hz approaches at 34 m/s, sound at 340 m/s. What do you hear?=>556 Hz, from 500 × 340/306
+#D. Fields
+Gravitational fields|2|=P11.7
+Electric and magnetic fields|16 iS.4|=P12.fld
+Motion in electromagnetic fields|17 2|=P12.lor
+Induction (HL)|18 10|=P12.far
+#E. Nuclear and quantum physics
+Structure of the atom|17 iS.5|=P12.rut
+Quantum physics (HL)|20 13|=P12.ein
+Radioactive decay|20|Which radiation is stopped by paper?;alpha;beta;gamma;neutrons|A sample falls to 1/16 of its activity in 40 days. Find its half-life=>10 days
+Fission|22|=P12.bin
+Fusion and stars|23 8|Main-sequence stars fuse hydrogen into;helium;iron;carbon;oxygen|A star is twice the Sun's surface temperature and the same size. How much brighter is it?=>16 times, since power grows as T⁴
+@iC|12|Chemistry|first assessed 2025|IB|C
+#Structure 1: particles
+The particulate nature of matter|iS.5|=S8.7
+The nuclear atom|1|=S9.8
+Electron configurations|2|=C11.2
+Counting particles: the mole|1|=C11.1
+Ideal gases|4|=P11.12
+#Structure 2: bonding
+The ionic model|3|=S9.9
+The covalent model|3|=C11.4
+The metallic model|3|=S7.4
+From models to materials|6 7 8|A material with low electronegativity difference and low average is;metallic;ionic;covalent;ideal|Why is an alloy usually harder than its pure metal?=>Different-sized atoms stop the layers sliding
+#Structure 3: classification
+The periodic table|3|=C11.3
+Functional groups|7|=S10.4
+#Reactivity 1: energy
+Measuring enthalpy changes|4|An exothermic reaction makes its surroundings;warmer;colder;heavier;darker|50 g of water warms by 10 °C. How much heat did it gain? c = 4.18=>2.09 kJ
+Energy cycles|12|Hess's law says enthalpy change does not depend on;the route;temperature;the products;mass|C + O₂ gives −394 kJ, CO + ½O₂ gives −283 kJ. Find ΔH for C + ½O₂ → CO=>−111 kJ
+Energy from fuels|12|=S9.13
+Entropy and spontaneity (HL)|13|=C11.5
+#Reactivity 2: how much, how fast, how far
+Amount of chemical change|4|=S10.1
+Rate of chemical change|16|=C12.3
+Extent of chemical change|16|=C11.6
+#Reactivity 3: mechanisms
+Proton transfer|18 iS.7|=S10.2
+Electron transfer|16|=C11.7
+Electron sharing: radicals|11 20|A radical has an;unpaired electron;extra proton;empty nucleus;ionic bond|Why does one CFC molecule destroy many ozone molecules?=>The chlorine radical is regenerated in each cycle
+Electron-pair sharing|11 19|=C11.8
+@iB|12|Biology|first assessed 2025|IB|B
+#A. Unity and diversity
+Water|iS.5|Water's cohesion comes from;hydrogen bonds;ionic bonds;metal bonds;gravity|Why can some insects walk on water?=>Hydrogen bonding gives a surface tension that carries their weight
+Nucleic acids|1|=B12.5
+Origins of cells (HL)|2|The Miller-Urey experiment made;amino acids;cells;DNA;oxygen|Why is RNA a candidate for the first genetic molecule?=>It can both store information and catalyse reactions
+Cell structure|1 iS.8|=B11.8
+Viruses (HL)|4 2|=B11.2
+Diversity of organisms|4|=B11.1
+Classification and cladistics (HL)|6|A group with one ancestor and all its descendants is a;clade;species;niche;clone|Why can DNA overturn a classification based on looks?=>Unrelated species can look alike through convergent evolution
+Evolution and speciation|6|=B12.6
+Conservation of biodiversity|6|=B12.13
+#B. Form and function
+Carbohydrates and lipids|1|Which stores most energy per gram?;lipid;glucose;starch;protein|Why does a seed store oil but a potato stores starch?=>Seeds must be light to travel, and oil holds about twice the energy per gram
+Proteins|1 2|=C12.10
+Membranes and transport|4 10 11|Facilitated diffusion needs;a protein channel;ATP;light;a vacuole|A cell swells and bursts in pure water but a plant cell does not. Why?=>The cell wall pushes back
+Organelles and compartments|4|Protein is modified and packed in the;Golgi apparatus;nucleus;mitochondrion;vacuole|What is gained by keeping digestive enzymes in lysosomes?=>The rest of the cell is protected and the acid pH they need is kept
+Cell specialisation|13|=B11.7
+Gas exchange|14 12|=B11.14
+Transport|15|=B11.15
+Muscle and motility (HL)|14 11|=B11.17
+Adaptation to environment|8|=S8.12
+Ecological niches|18|Two species with the same niche in one place will;compete until one is excluded;always share;merge;both grow|How do several warblers live in one tree?=>They feed in different parts of it, called resource partitioning
+#C. Interaction and interdependence
+Enzymes and metabolism|11|=B11.9
+Cell respiration|20 13|=B11.12
+Photosynthesis|20 13|=B11.11
+Chemical signalling (HL)|12|=B11.19
+Neural signalling|12|=B11.18
+Integration of body systems|24 iS.9|=S10.6
+Defence against disease|14 5|=B12.7
+Populations and communities|19|=B12.11
+Transfers of energy and matter|21 22 iS.11|=B12.12
+#D. Continuity and change
+DNA replication|2|DNA replication is;semi-conservative;conservative;random;one-way copying of RNA|After two rounds in light medium, what share of DNA molecules still holds an original strand?=>Half, or 2 of 4
+Protein synthesis|29 11|Making mRNA from DNA is;transcription;translation;replication;mutation|An mRNA codes for 100 amino acids. What is the least number of bases, with a stop codon?=>303
+Mutation and gene editing|30|A change of one base is a;point mutation;crossing over;fusion;clone|Why does deleting one base often do more harm than swapping one?=>Every later codon is read out of frame
+Cell and nuclear division|29|=B11.10
+Gene expression (HL)|30|Adding methyl groups to DNA usually;silences genes;copies genes;breaks genes;doubles genes|Why can identical twins differ in disease?=>Epigenetic marks change with life and environment
+Water potential|12|=S9.2
+Reproduction|32|=B12.2
+Inheritance|32 iS.10|=B12.4
+Homeostasis|25|=B11.16
+Natural selection|31 8|Natural selection acts directly on;phenotypes;genes unseen;species plans;fossils|Why do antibiotics breed resistance if stopped early?=>The survivors are the most resistant and they multiply
+Sustainability and change|28|Fishing at the rate stocks can regrow is a;sustainable yield;trophic cascade;keystone;monoculture|Pond weed doubles daily and fills a lake on day 30. When was it half full, and why does that matter?=>Day 29. Growth can look harmless until just before the limit
+Climate change|37|The gas adding most to human-caused warming is;carbon dioxide;oxygen;argon;nitrogen|A warming Arctic loses ice. Why does this speed warming further?=>Dark water absorbs more sunlight than white ice, a positive feedback
+@iE|12|Economics|Diploma course|IB|E
+#Introduction
+Scarcity and choice||=H9.8
+How economists think|1|=E11.8
+#Microeconomics
+Demand and supply|1|=H7.12
+Market equilibrium|3|=E11.12
+Elasticities|3|=E11.9
+Government intervention|4 5|A tax on a good with inelastic demand is paid mostly by;buyers;sellers;the state;nobody|A subsidy of ₹10 is given. Will the price fall by ₹10?=>Usually less, as sellers keep part, depending on elasticities
+Externalities and commons|6|=E12.12
+Public goods|7|A public good is non-rival and;non-excludable;cheap;private;scarce|Why do people under-pay for street lights if asked to donate?=>Each can enjoy them without paying, the free-rider problem
+Market power (HL)|4|A single seller is a;monopoly;duopoly;cartel;monopsony|Why do cartels tend to break down?=>Each member gains by secretly selling more
+#Macroeconomics
+Measuring economic activity|1|=E12.1
+Aggregate demand and supply|10|=E12.3
+Inflation and unemployment|11|=E11.7
+Inequality and poverty|10|A Gini coefficient of 0 means;perfect equality;perfect inequality;no income;full employment|Can poverty fall while inequality rises?=>Yes, if all gain but the rich gain faster
+Monetary and fiscal policy|11 12|To cool inflation, a central bank usually raises;interest rates;wages;tariffs;imports|MPC is 0.8. The state spends 10 billion more. What is the most that output can rise?=>50 billion, with a multiplier of 5
+#The global economy
+Free trade and protection|3|=G12.8
+Exchange rates|15|=E12.5
+Economic development|13|=H10.18
+@iZ|12|Business Management|Diploma course|IB|Z
+#Organisation
+Business and stakeholders||=Z11.1
+Types of organisation|1|=Z11.2
+#People
+Structure, leadership and motivation|1|=Z12.7
+#Finance
+Sources of finance|1|=Z11.8
+Costs, revenue and break-even|4|=H9.15
+Final accounts|5|=A11.8
+Ratios and cash flow|6|=A12.9
+#Marketing
+Marketing planning|1|=Z12.11
+Market research|8|=E11.2
+#Operations
+Operations and location|5|=G12.5
+@iK|12|Computer Science|first assessed 2027|IB|K
+#A. Concepts
+Computer fundamentals||=K11.1
+Data representation and logic|1|=K11.2
+Networks|1|=K12.10
+Databases and SQL|1|=K12.9
+Machine learning|2|=K11.3
+#B. Computational thinking
+Computational thinking||=K11.4
+Programming basics|6|=K11.6
+Data structures|7|=K12.3
+Searching, sorting and complexity|8|=K12.6
+File processing|7|=K12.2
+Object-oriented programming|7|A blueprint for objects is a;class;loop;method call;variable|When is composition better than inheritance?=>When one thing has another rather than is a kind of it
+Abstract data types (HL)|8 11|A tree node with no children is a;leaf;root;branch;stack|How tall is a balanced binary tree of 1000 nodes?=>About 10 levels, as 2¹⁰ = 1024

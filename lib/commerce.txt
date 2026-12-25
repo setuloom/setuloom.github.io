@@ -1,0 +1,166 @@
+@E11|11|Economics|Statistics and Microeconomics
+#Statistics
+Introduction to statistics|H9.8|Economics studies choices made under;scarcity;certainty;abundance;law|Is “most students are tall” a statistical statement?=>No. It needs a number and a clear group
+Collection of data|1|Data gathered first-hand is;primary;secondary;tertiary;official|A phone survey finds 90% own phones. What is wrong?=>People without phones could never be asked
+Organisation of data|2|The number of times a value occurs is its;frequency;range;mean;class|What is lost when data are grouped into classes?=>The exact values, so later results are approximate
+Presentation of data|3 H9.1|Parts of a whole are best shown by a;pie chart;line graph;map;histogram|A bar chart's axis starts at 90. How does it mislead?=>Small differences look huge
+Central tendency|3 M10.13|The middle value of ordered data is the;median;mean;mode;range|Speeds of 30 and 60 km/h over equal distances. What is the right average?=>40 km/h, the harmonic mean
+Correlation|5|A correlation of −1 means;perfect negative relation;no relation;cause and effect;error|r = 0 between X and Y. Are they unrelated?=>Not surely. A curved relation can also give zero
+Index numbers|5|An index for consumer prices is the;CPI;GDP;HDI;SENSEX|Salary rises from ₹20,000 to ₹24,000 while CPI goes from 100 to 125. Is the worker better off?=>No. The real wage is ₹19,200
+#Microeconomics
+Introduction to microeconomics|1 H9.8|A curve of possible outputs is the;PPF;demand curve;budget line;Phillips curve|What does a point inside the PPF show?=>Unused or badly used resources
+Consumer equilibrium and demand|8 H9.9|With two goods, a consumer is best off when MRS equals;the price ratio;income;zero;total utility|Price rises 10% and quantity falls 5%. Find the elasticity size=>0.5, so demand is inelastic
+Production and costs|8|When marginal cost is below average cost, average cost;falls;rises;is constant;is zero|TC = 100 + 4q + q². At what q is average cost least?=>q = 10, where 100/q = q
+Producer and supply|10|A competitive firm maximises profit where price equals;marginal cost;average cost;total cost;fixed cost|When should a loss-making firm keep running for now?=>While price covers average variable cost
+Market equilibrium|9 11 H9.9|A price ceiling below equilibrium causes;shortage;surplus;no change;inflation|Demand 120 − 2p, supply 20 + 3p. Find price, then the shortage at a ceiling of 15=>p = 20. At 15, demand is 90 and supply 65, a shortage of 25
+@E12|12|Economics|Macroeconomics and Indian Economic Development
+#Macroeconomics
+National income|E11.8 H10.19|GDP plus net factor income from abroad is;GNP;NDP;NNP;CPI|GDP at market price is 1000, indirect tax 120, subsidy 20, depreciation 50. Find NDP at factor cost=>850
+Money and banking|H10.20|India's central bank is the;RBI;SBI;SEBI;NABARD|The reserve ratio is 20%. How much money can a ₹1000 deposit support?=>₹5000, a multiplier of 5
+Income and employment|1|If MPC is 0.8, the multiplier is;5;0.8;1.25;8|Everyone tries to save more at once. What may happen?=>Spending and income fall, so total saving may not rise: the paradox of thrift
+Government budget|1 3|A government's total borrowing need is its;fiscal deficit;revenue surplus;trade balance;tax rate|Spending 500, receipts without borrowing 420, interest 50. Find the primary deficit=>30, from a fiscal deficit of 80
+Balance of payments|1 G12.8|A fall in a currency's market value is;depreciation;devaluation;inflation;appreciation|Why does a current account deficit need a capital account surplus?=>Foreign payments must be financed by inflows or by reserves
+#Indian economic development
+On the eve of independence|H8.4|Colonial India mainly exported;raw materials;machines;software;steel|What was the drain of wealth?=>India's export surplus paid for British costs rather than Indian investment
+Planning, 1950 to 1990|6 L12.10|HYV seeds began the;Green Revolution;White Revolution;IT boom;Quit India|Why did protecting industry help first and harm later?=>New firms could grow, but without rivals they stayed inefficient
+Reforms since 1991|7 5|LPG stands for liberalisation, privatisation and;globalisation;growth;government;goods|Has growth without jobs been a problem since 1991?=>Services grew fast but absorbed fewer workers than expected
+Human capital formation|8|Spending on education builds;human capital;physical capital;debt;land|Which comes first, growth or education?=>Each feeds the other, so cause runs both ways
+Rural development|8 H10.20|NABARD mainly deals with credit for;agriculture and villages;exports;cities;defence|Why do farmers still borrow from moneylenders?=>Fast loans, no papers and no collateral, though at high interest
+Employment|9 H10.19|Hiring workers without benefits is;casualisation;automation;promotion;outsourcing|Official unemployment is low but poverty is high. How?=>The poor cannot afford to be idle, so they take low-paid work
+Environment and sustainability|8 L12.6|The limit up to which nature absorbs waste is its;absorptive capacity;GDP;reserve ratio;yield|How would a carbon tax work?=>It makes polluters pay the social cost, so they cut where it is cheapest
+India, China and Pakistan|8 9|China's reforms began in;1978;1949;1991;2001|Why did China's manufacturing outpace India's?=>Earlier reform, basic schooling and health, infrastructure and export zones
+@A11|11|Accountancy|Financial Accounting
+#Foundations
+Introduction to accounting||The accounting equation is assets = liabilities +;capital;sales;expenses;cash|Name an event that matters to a firm but is never recorded=>The skill or morale of staff, as it cannot be measured in money
+Theory base|1|Recording losses early but not gains is;prudence;matching;going concern;cost|Why does the matching principle need accruals?=>Expenses must sit with the income they earned, whenever cash moves
+#Recording
+Recording transactions 1|1|Buying goods for cash credits;cash;purchases;sales;capital|Assets 5,00,000, liabilities 2,00,000. A profit of 40,000 and drawings of 10,000 follow. Find closing capital=>3,30,000
+Recording transactions 2|3|Credit purchases of goods go in the;purchases book;cash book;sales book;journal proper|Why keep a petty cash book on the imprest system?=>Small payments stay out of the main book and the fund always reconciles
+Bank reconciliation|4|A cheque issued but not yet paid makes the pass book balance;higher;lower;zero;wrong|Cash book shows 10,000. Unpaid cheques 3,000, bank charges 200. Find the pass book balance=>12,800
+Trial balance and errors|4|A trial balance checks;arithmetic accuracy;honesty;profit;cash|Which error still lets the trial balance agree?=>A full omission, or two errors that cancel
+#Adjustments
+Depreciation and provisions|2 3|Depreciation of equal amounts each year is;straight line;written down value;random;market value|An asset costs 1,00,000 with 10% written down each year. Value after 2 years?=>81,000
+#Statements
+Financial statements 1|6 7|Gross profit is net sales minus;cost of goods sold;salaries;tax;drawings|Opening stock 50, purchases 200, closing stock 70, sales 240. Find gross profit=>60
+Financial statements 2|8|Outstanding wages are a;current liability;fixed asset;income;reserve|Rent of 12,000 is paid for a year from 1 October. The year ends 31 March. How much is this year's expense?=>6,000
+@A12|12|Accountancy|Partnership and Company Accounts
+#Partnership
+Partnership basics|A11.9|Without a deed, partners share profit;equally;by capital;by age;by work|Without a deed, what interest does a partner's loan earn?=>6% a year
+Admission of a partner|1|The share given up by old partners is the;sacrificing ratio;gaining ratio;capital ratio;current ratio|A and B share 3 : 2. C joins for 1/5. Find the new ratio=>12 : 8 : 5
+Retirement and death|2|On retirement, goodwill is adjusted in the;gaining ratio;old ratio;sacrificing ratio;equal ratio|A, B, C share 5 : 3 : 2. B retires. What is A : C?=>5 : 2, if nothing else is agreed
+Dissolution of a firm|3|On dissolution, assets are moved to the;realisation account;trading account;suspense account;bank only|In what order are debts paid?=>Outside debts, then partners' loans, then capital
+#Company accounts
+Share capital|1 A11.4|Money received above face value is;securities premium;discount;dividend;goodwill|100 shares of ₹10, ₹6 paid, are forfeited and reissued at ₹7 as fully paid. What goes to capital reserve?=>₹300, from 600 forfeited less 300 discount
+Debentures|5|Debenture holders are the company's;creditors;owners;directors;auditors|Why might a firm prefer debentures to shares?=>Interest cuts tax and control is not shared, but it must be paid
+#Analysis
+Financial statements of a company|A11.9 5|Goodwill is an;intangible asset;current asset;expense;equity|What is the difference between a reserve and a provision?=>A reserve comes out of profit, a provision is charged before profit
+Analysis of statements|7|Figures shown as a percentage of sales form a;common-size statement;cash flow;ledger;budget|Sales rise 20% and profit 5%. What should you look at?=>Costs rising faster than sales, line by line
+Accounting ratios|8|Current assets divided by current liabilities is the;current ratio;quick ratio;debt ratio;turnover|The current ratio is 2 : 1. A creditor is paid. Does it rise or fall?=>It rises
+Cash flow statement|8 9|Buying machinery is a cash flow from;investing;operating;financing;trading|Can a profitable firm run out of cash?=>Yes, if money is stuck in stock and unpaid bills
+@Z11|11|Business Studies|Business Studies
+#Foundations of business
+Nature and purpose of business|H9.15|Business aims mainly to earn;profit;grants;marks;votes|Is profit the reward for risk alone?=>Also for new ideas, organisation and meeting needs better than others
+Forms of organisation|1|A business owned by one person is a;sole proprietorship;partnership;company;cooperative|When does a partnership beat a company?=>For small trusted teams wanting speed and few legal duties
+Public, private and global enterprises|2|LIC is an example of a;statutory corporation;partnership;cooperative;trust|Why do public enterprises keep running at a loss?=>Some have social aims, and some face weak pressure to improve
+Formation of a company|2|A company's name and aims are in its;memorandum;prospectus;invoice;minutes|What does “separate legal person” mean in practice?=>The company owns its assets and owners lose only what they invested
+#Services and ethics
+Business services|1|Insurance spreads;risk;profit;stock;tax|Why can't you insure your neighbour's house?=>You have no insurable interest in it
+Emerging modes of business|5|Selling online from firm to customer is;B2C;B2B;C2C;B2G|Why are early online firms willing to lose money?=>To gain users first, since networks grow in value with size
+Social responsibility and ethics|1|A firm's duty beyond profit is;social responsibility;dividend;tax only;audit|Is green packaging that costs more good business?=>It can be, through loyalty, lower risk and future rules
+#Finance and trade
+Sources of finance|4|Money raised from owners is;equity;debt;trade credit;overdraft|A firm needs money for 20 years. Why not use trade credit?=>Long needs must match long sources, or it must keep renewing
+MSME and entrepreneurship|8|MSME stands for micro, small and medium;enterprises;exports;estates;earnings|What stops small firms from growing?=>Costly credit, late payments, rules and thin markets
+Internal trade|1 5|The seller between producer and retailer is a;wholesaler;consumer;agent of law;banker|Does cutting out middlemen always lower price?=>No. Someone must still store, move and take risk
+International business|10 H10.21|Selling goods abroad is;export;import;licensing;franchising|Export, license or build a factory: how should a firm choose?=>Weigh control, risk, cost and how much it knows about the market
+@Z12|12|Business Studies|Principles of Management and Business Finance
+#Principles and functions
+Nature of management|Z11.1|Doing the right task is effectiveness. Doing it with least cost is;efficiency;coordination;staffing;planning|Is management an art, a science or a profession?=>It has a body of knowledge and needs practice, but entry is not restricted
+Principles of management|1|Unity of command means one worker has;one boss;one task;one rule;one day off|Which of Fayol's principles does a matrix structure break?=>Unity of command
+Business environment|1|A change in interest rates is part of the … environment;economic;social;legal;natural|How can one change be a threat and a chance at once?=>Demand for clean cars threatens petrol makers and helps battery makers
+Planning|1|Planning is a function that comes;first;last;never;after control|Planning cannot stop shocks. Why do it?=>It sets direction and prepares choices before they are needed
+Organising|4 2|Giving authority to people below is;delegation;control;staffing;motivation|Can responsibility be delegated?=>Authority can, but the giver stays accountable
+Staffing|5|Finding possible candidates is;recruitment;selection;training;appraisal|Promote from inside or hire from outside?=>Inside lifts morale and is quick, outside brings new ideas
+Directing|5 6|Maslow placed at the base;physiological needs;esteem;safety;self-actualisation|Pay is raised but effort does not change. Why might that be?=>Pay may remove unhappiness without giving meaning or growth
+Controlling|4|Comparing results with standards is;controlling;staffing;branding;financing|What is management by exception?=>Act only on large deviations and leave small ones to staff
+#Finance and marketing
+Financial management|Z11.8|Using debt to raise returns to owners is;trading on equity;hedging;auditing;listing|ROI is 15% and debt costs 10%. What does more debt do to EPS?=>It raises it, but losses hurt more in a bad year
+Financial markets|9|India's securities regulator is;SEBI;RBI;IRDAI;NABARD|What is the difference between primary and secondary markets?=>New securities are sold in the first and traded in the second
+Marketing|3|The four Ps are product, price, place and;promotion;people;profit;process|Why price at ₹999 and not ₹1000?=>Buyers read the first digit and feel it is cheaper
+Consumer protection|11 H10.22|A consumer's right to choose needs;competition;monopoly;rationing;tax|Does a “no refund” sign end a buyer's rights?=>No. The law still covers faulty goods
+@K11|11|Computer Science|NCERT Computer Science
+#Systems
+Computer system|S7.3|The unit that does calculations is in the;CPU;monitor;keyboard;printer|Why does adding RAM often speed up a slow computer?=>It swaps less data with the much slower disk
+Encoding and number systems|M8.3 1|Hexadecimal F equals;15;16;14;10|Convert binary 11010110 to hexadecimal=>D6
+Emerging trends|1|Renting computing over the internet is;cloud computing;coding;caching;compiling|Why can a face recognition model be unfair?=>It learns from data in which some groups are under-represented
+#Programming
+Problem solving|M9.11|A picture of an algorithm's steps is a;flowchart;pie chart;database;loop|You have 8 coins, one heavier. How few weighings on a balance find it?=>2: weigh 3 against 3, then compare within the group
+Getting started with Python|4|In Python, 7 // 2 gives;3;3.5;4;1|What does print(2 ** 3 ** 2) show, and why?=>512, as ** groups from the right
+Flow of control|5|A loop that runs while a condition holds is;while;if;def;import|How many times does the inner line run in two nested loops where i is 0 to n−1 and j is 0 to i?=>n(n + 1)/2
+Functions|6|A function sends back a value with;return;print;input;break|Write a one-line recursive factorial=>f = lambda n: 1 if n < 2 else n * f(n - 1)
+Strings|6|"python"[1] gives;y;p;t;n|How do you test for a palindrome in one expression?=>s == s[::-1]
+Lists|6 8|A list in Python is;mutable;fixed;sorted;unique|a = [1, 2], then b = a, then b.append(3). What is a?=>[1, 2, 3], since both names point to one list
+Tuples and dictionaries|9|Dictionary values are found by;key;position;size;colour|Why can a tuple be a dictionary key but not a list?=>Keys must be hashable, so they cannot change
+#Society
+Societal impact|3|Tricking people to reveal passwords is;phishing;hashing;caching;streaming|Can data with names removed still identify you?=>Often yes. A few details together, such as date of birth and pin code, can be unique
+@K12|12|Computer Science|NCERT Computer Science
+#Programming
+Exception handling|K11.6 K11.7|Dividing by zero in Python raises;ZeroDivisionError;NameError;KeyError;SyntaxError|What does the finally block guarantee?=>It runs whether or not an error happened
+File handling|1 K11.8|The mode that adds to the end of a file is;"a";"r";"w";"x"|Why use “with open(...)”?=>The file closes by itself even if an error occurs
+Stack|K11.9|A stack works by;last in, first out;first in, first out;random order;priority|Evaluate the postfix 5 3 2 * + 4 −=>7
+Queue|3|A queue removes from the;front;rear;middle;top|Build a queue from two stacks. How?=>Push to one. To remove, pour it into the other when that is empty
+Sorting|K11.6 K11.9|Bubble sort's worst case grows as;n²;n;log n;1|Can any comparison sort beat n log n in the worst case?=>No. n! orders need at least log₂(n!) comparisons
+Searching|5|Binary search needs data that is;sorted;random;numeric only;short|How many checks can find one name among a million by binary search?=>20, as 2²⁰ is just over a million
+#Data
+Understanding data|K11.11|Data with a fixed table format is;structured;unstructured;random;encrypted|Mean 50, one value typed as 500 instead of 50 in ten. What does the mean become?=>95
+Database concepts|7|A column that uniquely identifies rows is the;primary key;foreign key;index card;tuple|Why split one big table into two?=>To store each fact once and avoid conflicting updates
+SQL|8|To choose rows in SQL, use;WHERE;ORDER BY;SELECT *;DROP|What is the difference between WHERE and HAVING?=>WHERE filters rows, HAVING filters groups
+#Networks
+Computer networks|K11.1|A network across a city is a;MAN;LAN;PAN;WAN|10 computers, each linked directly to every other. How many cables?=>45
+Data communication|10|Data speed is measured in;bits per second;metres;pixels;volts|How long does a 100 MB file take on an 80 Mbps line?=>10 seconds, since a byte is 8 bits
+Security|10 K11.11|A program that locks files for money is;ransomware;firewall;cookie;router|Why does a site store a hash and not your password?=>A stolen hash cannot be turned back easily, especially with salt
+@N8|8|English|Skills across Classes 6 to 8
+#Grammar
+Parts of speech||“Quickly” is an;adverb;adjective;noun;verb|Use “light” as a noun, a verb and an adjective=>Switch on the light. Light the lamp. A light bag
+Sentences and punctuation|1|A sentence needs a subject and a;verb;comma;simile;title|Punctuate to change the meaning: lets eat grandma=>Let's eat, Grandma!
+Tenses|1|“She has eaten” is present;perfect;continuous;simple;future|Explain the difference: “I lived here” and “I have lived here”=>The first is over, the second still continues
+Subject-verb agreement|2|“Each of the boys … a bat” takes;has;have;are;were|Correct: “The list of items are long”=>The list … is long. The subject is “list”
+#Reading and writing
+Reading for meaning|2|The main point of a passage is its;theme;title;margin;footnote|How can you tell a fact from an opinion?=>A fact can be checked, an opinion rests on judgement
+Paragraph writing|2 4 5|A paragraph's main idea is in the;topic sentence;last word;heading only;quotation|Cut to ten words: “Due to the fact that it was raining we did not go out”=>Because it was raining, we stayed in
+Figures of speech|5|“Brave as a lion” is a;simile;metaphor;pun;rhyme|Turn that simile into a metaphor=>He was a lion in battle
+Letters and stories|6|A formal letter should be;polite and brief;full of slang;unsigned;in verse|Begin a story in the middle of the action in one sentence=>Any line with action first, such as: The bridge snapped before she reached the end
+@N10|10|English|Skills across Classes 9 and 10
+#Grammar
+Modals and determiners|N8.1|“You must stop” shows;obligation;ability;permission;doubt|How do “may”, “might” and “must” differ in certainty?=>May is possible, might is less likely, must is almost sure
+Reported speech|N8.3|He said, “I am ill.” → He said that he;was ill;is ill;will be ill;be ill|When does the tense not shift in reported speech?=>When the reporting verb is present, or the fact is always true
+Active and passive|N8.3 N8.4|“The cake was eaten” is;passive;active;reported;conditional|When is the passive the better choice?=>When the doer is unknown or matters less than the act
+#Reading and writing
+Analysing a text|N8.5|Reading between the lines is;inference;scanning;skimming;spelling|A narrator says “I'm not jealous” three times. What might you infer?=>That he is, so the narrator may be unreliable
+Poetry appreciation|N8.7 4|Repeating first sounds is;alliteration;rhyme;irony;metre|How can line breaks change meaning?=>A pause isolates a word and can delay or twist the sense
+Analytical paragraph|N8.6|A paragraph on a chart should;state the main trend;list every number;give a story;ignore data|Sales went 10, 12, 30, 31. What is the one thing to say first?=>They more than doubled in the third year, with little change either side
+Formal letters|N8.8 1|A letter to the editor should open with;the purpose;a joke;your life story;a demand|How do you disagree firmly and stay polite?=>Name the shared aim, state the fact, then the request
+Character and theme|4|A story's central idea is its;theme;plot;setting;cast|How is a character shown rather than told?=>By action, speech and what others notice
+@N12|12|English|Skills across Classes 11 and 12
+#Reading
+Unseen passages|N10.4|The attitude of a writer is the;tone;plot;font;rhyme|How do you find an argument's hidden assumption?=>Ask what must be true for the conclusion to follow from the reasons
+Note making|1|Good notes use headings and;abbreviations;full copies;dialogue;rhymes|Why does summarising beat highlighting for memory?=>You must rebuild the idea, which is a form of recall
+#Writing
+Notice and invitation|N10.7|A notice must give what, when and;where;why not;who cares;how often|Cut a 70-word notice to 40 without losing facts. What goes first?=>Greetings, adjectives and repeated words
+Article and report|N10.6 2|A report is mainly;factual;poetic;secret;fictional|What makes an opening line work?=>A specific detail or tension that raises a question
+Debate and speech|4 1|Answering the other side's point is a;rebuttal;refrain;preface;prologue|What is a straw man?=>Attacking a weaker version of what the other side said
+Letters and applications|N10.7|A job letter should show;fit with evidence;only praise;salary history;poems|Turn “I am hardworking” into evidence=>I ran a 50-member club and doubled its events in a year
+#Literature
+Reading prose closely|N10.8 1|The person telling a story is the;narrator;editor;critic;reader|Why might an author choose an unreliable narrator?=>To make readers judge the truth for themselves
+Reading poetry closely|N10.5|A comparison carried through a poem is an;extended metaphor;index;epilogue;essay|How do sound and sense work together?=>Harsh or soft sounds can echo the mood the words describe
+Reading drama and long texts|7|A speech made alone on stage is a;soliloquy;chorus;prologue;stanza|How does dramatic irony build tension?=>We know what the character does not
+@I10|10|Hindi|व्याकरण, Classes 6 to 10
+#शब्द
+संज्ञा और सर्वनाम||“वह” किस प्रकार का शब्द है?;सर्वनाम;संज्ञा;क्रिया;विशेषण|“आप” किन दो पुरुषों में आ सकता है?=>मध्यम पुरुष और आदर के साथ अन्य पुरुष
+विशेषण और क्रिया|1|“मीठा आम” में विशेषण है;मीठा;आम;दोनों;कोई नहीं|“मीठा बोलना” में “मीठा” क्या है?=>क्रियाविशेषण, क्योंकि यह क्रिया बताता है
+उपसर्ग और प्रत्यय|1|“अज्ञान” में उपसर्ग है;अ;ज्ञान;न;अज्ञ|“अलौकिक” को तोड़िए=>अ + लोक + इक
+संधि|3|विद्या + आलय =;विद्यालय;विद्यआलय;विद्यलय;विद्यालाय|“महोत्सव” का संधि-विच्छेद और भेद बताइए=>महा + उत्सव, गुण संधि
+समास|3 4|“राजपुत्र” में समास है;तत्पुरुष;द्वंद्व;द्विगु;अव्ययीभाव|“पीतांबर” दो समासों में कैसे आ सकता है?=>पीला वस्त्र (कर्मधारय) या विष्णु (बहुव्रीहि)
+#वाक्य
+वाक्य भेद|2|“जब वर्षा हुई तब मोर नाचा” है;मिश्र वाक्य;सरल वाक्य;संयुक्त वाक्य;आज्ञावाचक|इसे सरल वाक्य में बदलिए=>वर्षा होने पर मोर नाचा
+वाच्य|6|“राम से चला नहीं जाता” में वाच्य है;भाववाच्य;कर्तृवाच्य;कर्मवाच्य;कोई नहीं|“मैंने पत्र लिखा” को कर्मवाच्य में बदलिए=>मेरे द्वारा पत्र लिखा गया
+अलंकार|2 5|“चारु चंद्र की चंचल किरणें” में अलंकार है;अनुप्रास;उपमा;रूपक;यमक|उपमा और रूपक में क्या अंतर है?=>उपमा में समानता बताई जाती है, रूपक में दोनों को एक मान लिया जाता है

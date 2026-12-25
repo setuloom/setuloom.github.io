@@ -1,0 +1,161 @@
+@M6|6|Maths|Ganita Prakash
+#Numbers and patterns
+Patterns in mathematics||The next square number after 1, 4, 9, 16 is;25;20;24;36|What is the sum of the first 50 odd numbers?=>2500, because the first n odd numbers always add to n²
+#Geometry
+Lines and angles||An angle of 120° is called;obtuse;acute;right;reflex|What is the smaller angle between clock hands at 2:20?=>50°. Minute hand at 120°, hour hand at 70°
+#Numbers and patterns
+Number play|1|Which of these numbers reads the same backwards?;1221;1212;1231;2212|Start with 3524. Arrange digits largest minus smallest, and repeat. Where does it settle?=>6174, Kaprekar's constant: 5432 − 2345 = 3087, 8730 − 378 = 8352, 8532 − 2358 = 6174
+Data handling||In a pictograph, one symbol stands for 5 books. Four symbols mean;20 books;4 books;9 books;25 books|Five numbers average 12. One is removed and the average becomes 10. What was removed?=>20, since 60 − 40 = 20
+Prime time|3|Which of these is a prime number?;29;27;21;39|What is the smallest number divisible by every number from 1 to 10?=>2520
+#Geometry
+Perimeter and area||A rectangle is 6 cm by 4 cm. Its area is;24 cm²;20 cm²;10 cm²;48 cm²|A rectangle with whole-number sides has perimeter 26 cm. What is its largest area?=>42 cm², from 6 × 7
+#Numbers and patterns
+Fractions|5|Which fraction equals 1/2?;4/8;2/5;3/5;5/12|Write 5/6 as a sum of two different unit fractions=>1/2 + 1/3
+#Geometry
+Constructions|2|All points on a circle are the same distance from its;centre;diameter;chord;edge|How many different squares can be drawn on a 4 × 4 grid of small squares, along the grid lines?=>30, from 16 + 9 + 4 + 1
+Symmetry|2 8|How many lines of symmetry does a square have?;4;2;1;8|Which regular polygon has rotational symmetry every 40°?=>The nonagon, with 9 sides
+#Numbers and patterns
+The other side of zero|1|Which number is smallest?;−7;−2;0;3|Find 1 − 2 + 3 − 4 + … + 99 − 100=>−50, as fifty pairs of −1
+@M7|7|Maths|Ganita Prakash 1 and 2
+#Numbers
+Large numbers|M6.3|One crore equals;100 lakh;10 lakh;1000 lakh;1 lakh|How many digits are used to number the pages of a 250-page book?=>642, from 9 + 180 + 453
+Arithmetic expressions|M6.10|The value of 6 + 4 × 3 is;18;30;13;22|Using four 4s and basic operations, make 9=>4 + 4 + 4/4 = 9
+Decimals|M6.7|Which decimal is largest?;0.5;0.45;0.405;0.054|What is the 100th digit after the decimal point in 1/7?=>8. The block 142857 repeats and 100 leaves remainder 4
+#Algebra
+Letter-numbers|2|If a = 3, then 2a + 1 is;7;24;6;9|Matchstick squares in a row share sides. How many sticks for n squares?=>3n + 1
+#Geometry
+Parallel and intersecting lines|M6.2|Two lines cross. One angle is 70°. The vertically opposite angle is;70°;110°;20°;90°|A zigzag between two parallel lines makes 40° with the top line and 30° with the bottom. What is the angle at its bend?=>70°. Draw a third parallel through the bend
+#Numbers
+Number play|M6.5|The sum of two odd numbers is always;even;odd;prime;a multiple of 4|Can five odd numbers add up to 100?=>No. An odd count of odd numbers always has an odd sum
+#Geometry
+Triangles|5 M6.8|Two angles of a triangle are 50° and 60°. The third is;70°;60°;80°;110°|How many triangles with whole-number sides have perimeter 12?=>3: (2,5,5), (3,4,5), (4,4,4)
+#Numbers
+Working with fractions|M6.7|2/3 × 3/4 equals;1/2;5/7;6/7;8/9|Find 1/(1×2) + 1/(2×3) + … + 1/(99×100)=>99/100, since each term is 1/n − 1/(n+1)
+#Geometry
+Congruent triangles|7|Which is not enough to prove triangles congruent?;AAA;SSS;SAS;ASA|A point is equally far from the ends of a segment. Prove it lies on the perpendicular bisector=>Join it to the midpoint. SSS gives congruent triangles, so the two angles at the midpoint are equal and each is 90°
+#Numbers
+Operations with integers|M6.10|(−4) × (−3) equals;12;−12;−7;7|The product of 5 integers is negative. How many of them can be negative?=>1, 3 or 5
+Common factors and multiples|M6.5|The HCF of 12 and 18 is;6;3;36;2|Three bells ring every 12, 15 and 20 minutes. They ring together at 8:00. When next?=>9:00, as the LCM is 60
+Multiplying decimals|3 8|0.2 × 0.3 equals;0.06;0.6;0.5;0.006|Write 0.777… as a fraction=>7/9
+#Data
+Averages and spread|M6.4|The median of 3, 9, 5, 7, 1 is;5;3;7;9|Five whole numbers have mean 6, median 5 and only mode 4. What is the largest possible value?=>11. The list is 4, 4, 5, 6, 11
+#Geometry
+Constructions and tilings|9|Which regular polygon cannot tile a flat floor by itself?;pentagon;triangle;square;hexagon|Can a chessboard missing two opposite corners be covered by dominoes?=>No. Both corners are the same colour, leaving 30 and 32
+#Algebra
+Finding the unknown|4 10|If 3x + 5 = 20, then x is;5;15;8;25|A father is 4 times his son's age. In 20 years he will be twice as old. How old is the son?=>10, since 4x + 20 = 2(x + 20)
+@M8|8|Maths|Ganita Prakash 1 and 2
+#Numbers
+Squares and cubes|M7.6 M6.1|The cube root of 125 is;5;25;15;3|100 lockers are toggled by 100 students, the nth toggling every nth. Which stay open?=>The ten perfect squares, because only squares have an odd number of factors
+Powers|1 M7.10|2³ × 2⁴ equals;2⁷;2¹²;4⁷;2|What is the last digit of 7¹⁰⁰?=>1. The last digits cycle 7, 9, 3, 1
+A story of numbers|2 M7.1|In base 2, the number 101 means;5;101;3;6|Write 45 in base 2=>101101
+#Geometry
+Quadrilaterals|M7.9 M7.5|The angles of a quadrilateral add to;360°;180°;270°;540°|Join the midpoints of any quadrilateral's sides. What shape appears?=>Always a parallelogram, as each side is parallel to a diagonal
+#Numbers
+Divisibility|M7.11|A number is divisible by 9 when 9 divides;its digit sum;its last digit;half of it;its first digit|Find the missing digit * if 47*32 is divisible by 11=>4, since 4 − 7 + * − 3 + 2 = * − 4 must be 0
+#Algebra
+Distributive property|M7.4|(a + b)² equals;a² + 2ab + b²;a² + b²;2a + 2b;a² + ab + b²|Work out 103 × 97 without long multiplication=>9991, from 100² − 3²
+#Proportion
+Proportional reasoning 1|M7.8|If 3 pens cost ₹24, then 5 pens cost;₹40;₹45;₹29;₹120|A map scale is 1 : 50,000. A field is 4 cm² on the map. What is its real area?=>1 km². Each cm is 0.5 km, so each cm² is 0.25 km²
+Percentages|7 M7.12|25% of 80 is;20;25;40;32|A price rises 20% and then falls 20%. What is the net change?=>A fall of 4%, as 1.2 × 0.8 = 0.96
+#Geometry
+Baudhayana-Pythagoras theorem|1 M7.7|A right triangle has legs 6 and 8. Its hypotenuse is;10;14;12;100|An ant walks on the surface of a 1 m cube between opposite corners. What is the shortest path?=>√5 m. Unfold two faces into a 1 × 2 rectangle
+#Proportion
+Proportional reasoning 2|7|6 workers take 10 days. At the same rate, 12 workers take;5 days;20 days;8 days;12 days|Pipe A fills a tank in 6 h, B in 3 h. How long together?=>2 hours, as 1/6 + 1/3 = 1/2
+#Geometry
+Solids and geometric themes|M7.14|A cube has how many edges?;12;8;6;10|A polyhedron has 12 pentagon faces. How many vertices?=>20. There are 30 edges and V − 30 + 12 = 2
+#Data
+Dots and lines|M7.13|A line graph is best for showing;change over time;parts of a whole;names;angles|Adding one value of 60 to 9 values of mean 40 gives what mean?=>42, as 420 ÷ 10
+#Algebra
+Algebra play|6 M7.15|If 2x − 3 = x + 4, then x is;7;1;4;−7|Think of a number, double it, add 10, halve it, subtract the original. Why is it always 5?=>(2n + 10)/2 − n = 5
+#Geometry
+Area|4 M6.6|A triangle has base 10 cm and height 6 cm. Its area is;30 cm²;60 cm²;16 cm²;15 cm²|A trapezium has parallel sides 8 and 12 and equal slant sides 5. Find its area=>10√21 ≈ 45.8. Height² = 25 − 4
+@M9|9|Maths|Ganita Manjari 1 and 2
+#Algebra
+Coordinates|M8.9 M7.10|The point (−2, 3) lies in quadrant;II;I;III;IV|Find the point on the x-axis equally far from (2, 3) and (6, 1)=>(3, 0). Set (x−2)² + 9 = (x−6)² + 1, so 8x = 24
+Linear polynomials|M8.13|The degree of 5x + 2 is;1;0;2;5|f is linear with f(1) = 5 and f(3) = 11. Find f(10)=>32, as f(x) = 3x + 2
+#Numbers
+The world of numbers|M8.1 M7.12|Which number is irrational?;√2;0.25;22/7;√9|Simplify 1/(√2 + 1) + 1/(√3 + √2) + … + 1/(√100 + √99)=>9. Rationalise each and the sum telescopes to √100 − 1
+#Algebra
+Algebraic identities|M8.6 2|x² − 9 factorises as;(x + 3)(x − 3);(x − 3)²;(x + 9)(x − 1);x(x − 9)|If a + b + c = 0, find a³ + b³ + c³ in terms of abc=>3abc
+#Geometry
+Circles|M7.9 M8.4|An angle in a semicircle is;90°;45°;180°;60°|Two parallel chords of 6 and 8 lie on opposite sides of the centre of a circle of radius 5. How far apart are they?=>7, from 4 + 3
+Perimeter and area|M8.14 M8.9|Heron's formula needs the triangle's;three sides;three angles;height only;one side|Find the area of a triangle with sides 13, 14, 15=>84. s = 21 and √(21·8·7·6) = 84
+#Data and chance
+Probability|M8.8 M7.13|A fair die is rolled. The chance of an even number is;1/2;1/6;1/3;2/3|Two dice are rolled. Which is likelier, a sum of 7 or a sum of 8?=>7, with 6 ways out of 36 against 5
+#Algebra
+Sequences and progressions|2 M6.1|The next term of 3, 7, 11, 15 is;19;18;20;21|A ball dropped from 1 m rebounds to half its height each time. How far does it travel in all?=>3 m, from 1 + 2(1/2 + 1/4 + …)
+#Reasoning
+Propositions and converses|M7.6|The converse of “if P then Q” is;if Q then P;if not P then Q;P and Q;not Q|Is the converse of “multiples of 4 are even” true?=>No. 6 is even but is not a multiple of 4
+#Data and chance
+Understanding data|M8.12|Which average is most affected by one huge value?;mean;median;mode;none of them|Group A has 20 students with mean 60, B has 30 with mean 70. What is the combined mean?=>66, weighted by size
+#Reasoning
+Algorithms|9 M7.11|An algorithm must always;finish after clear steps;use a computer;use algebra;have one step|Use Euclid's algorithm to find the HCF of 1071 and 462=>21: remainders 147, 21, 0
+#Geometry
+Quadrilaterals and proof|M8.4 9|The diagonals of a rhombus;meet at right angles;are always equal;are parallel;never meet|P is any point inside a rectangle ABCD. Prove PA² + PC² = PB² + PD²=>Drop perpendiculars from P to the sides. Each total uses the same four squares
+#Algebra
+Two variables, one line|1 2|How many solutions does x + y = 5 have?;infinitely many;one;none;five|For which k do kx + 2y = 5 and 3x + y = 1 never meet?=>k = 6, where the slopes match but the lines differ
+#Geometry
+Surface area and volume|6 M8.11|A cylinder has radius r and height h. Its volume is;πr²h;2πrh;πr²h/3;4πr³/3|A sphere just fits inside a cylinder. What fraction of the cylinder does it fill?=>2/3
+@M10|10|Maths|NCERT Mathematics
+#Number systems
+Real numbers|M9.3 M7.11|If HCF × LCM = 180 and one number is 12, the other is;15;12;18;10|Prove that √5 is irrational=>If √5 = p/q in lowest terms then 5 divides p, and so 5 divides q, a contradiction
+#Algebra
+Polynomials|M9.4 M9.2|The sum of zeroes of x² − 5x + 6 is;5;−5;6;1|α, β are zeroes of x² − 4x + 1. Find α³ + β³=>52, from 64 − 3·1·4
+Pairs of linear equations|M9.13|If x + y = 7 and x − y = 3, then x is;5;2;4;10|A boat goes 30 km upstream and 44 km downstream in 10 h, and 40 up and 55 down in 13 h. Find both speeds=>Boat 8 km/h, stream 3 km/h
+Quadratic equations|2|The discriminant of x² + 4x + 4 is;0;16;8;−8|For which k does x² − kx + 9 = 0 have equal roots?=>k = 6 or −6
+Arithmetic progressions|M9.8|The 10th term of 2, 5, 8, … is;29;30;32;27|The sum of n terms of an AP is 3n² + 5n. Find its common difference=>6
+#Geometry
+Triangles|M9.9 M8.7|Similar triangles have sides in ratio 2 : 3. Their areas are in ratio;4 : 9;2 : 3;8 : 27;1 : 1|In a right triangle, the altitude to the hypotenuse splits it into 4 and 9. How long is the altitude?=>6, since h² = 4 × 9
+#Coordinate geometry
+Coordinate geometry|M9.1 M8.9|The distance between (0, 0) and (3, 4) is;5;7;25;1|In what ratio does the x-axis divide the join of (2, −3) and (5, 6)?=>1 : 2
+#Trigonometry
+Trigonometry|6 M8.9|sin 30° equals;1/2;√3/2;1;1/√2|If sin θ + cos θ = √2, find tan θ + cot θ=>2. Squaring gives sin θ cos θ = 1/2
+Heights and distances|8|From 10 m away, a pole's top is at 45°. Its height is;10 m;5 m;20 m;17.3 m|A tower's elevation is 30°. Walking 40 m closer makes it 60°. How tall is it?=>20√3 ≈ 34.6 m
+#Geometry
+Circles and tangents|M9.5 6|A tangent meets the radius at;90°;45°;180°;60°|A circle is inscribed in a triangle with sides 6, 8, 10. What is its radius?=>2, from area ÷ half-perimeter = 24/12
+#Mensuration
+Areas of sectors|M9.5|A 90° sector is what fraction of its circle?;1/4;1/2;1/3;1/9|Four coins of radius 7 touch each other in a square. What area lies between them? Use π = 22/7=>42, from 196 − 154
+Surface areas and volumes|M9.14|A cone and cylinder share base and height. Their volumes are in ratio;1 : 3;1 : 2;1 : 1;2 : 3|A solid sphere of radius 6 is melted into cones of radius 2 and height 3. How many?=>72, from 288π ÷ 4π
+#Statistics and probability
+Statistics|M9.10|For grouped data, 3 × median equals;mode + 2 × mean;mean + mode;2 × mode;mean + 2 × mode|The mean of 100 values is 40. One value was read as 53 but was 83. Find the true mean=>40.3
+Probability|M9.7|A card is drawn from 52. The chance of a king is;1/13;1/52;1/4;4/13|What is the chance that a random leap year has 53 Sundays?=>2/7
+@M11|11|Maths|NCERT Mathematics
+#Sets and functions
+Sets|M9.9|A set with 3 elements has how many subsets?;8;6;3;9|In a class of 60, 40 like maths, 30 like physics and 5 like neither. How many like both?=>15
+Relations and functions|1 M9.1|The domain of √(x − 2) is;x ≥ 2;x > 0;all real x;x ≤ 2|Find the range of f(x) = x/(1 + x²)=>[−1/2, 1/2]
+Trigonometric functions|M10.8 2|π radians equals;180°;90°;360°;57°|Find the value of cos 20° cos 40° cos 80°=>1/8
+#Algebra
+Complex numbers|M10.4|i² equals;−1;1;i;0|If |z| = 1 and z ≠ −1, show that (z − 1)/(z + 1) is purely imaginary=>Multiply by the conjugate of the bottom. The real part is |z|² − 1 = 0
+Linear inequalities|M10.3|If −2x < 6 then;x > −3;x < −3;x > 3;x < 3|Solve (x − 1)/(x + 2) > 0=>x < −2 or x > 1
+Permutations and combinations|1|⁵C₂ equals;10;20;5;25|How many arrangements of BANANA have no two Ns together?=>40. Arrange BAAA in 4 ways, then choose 2 of 5 gaps
+Binomial theorem|6 M9.4|The sum of coefficients of (1 + x)⁵ is;32;5;16;10|Find the term free of x in (x + 1/x)⁸=>70
+Sequences and series|M10.5|The 5th term of 2, 6, 18, … is;162;54;486;30|Find 1 + 2/3 + 3/9 + 4/27 + …=>9/4, using Σ n rⁿ⁻¹ = 1/(1 − r)² with r = 1/3
+#Coordinate geometry
+Straight lines|M10.7 3|The slope of 2x + y = 5 is;−2;2;5;1/2|Find the image of (1, 2) in the line x + y = 5=>(3, 4)
+Conic sections|9|The focus of y² = 8x is;(2, 0);(8, 0);(0, 2);(4, 0)|For which c is y = x + c tangent to x² + y² = 8?=>c = ±4
+Three-dimensional geometry|M10.7|The point (0, 0, 5) lies on the;z-axis;x-axis;y-axis;xy-plane|Find the centroid of the triangle (1,2,3), (3,4,5), (5,6,7)=>(3, 4, 5)
+#Calculus
+Limits and derivatives|2 3 7|The derivative of x³ is;3x²;x²;3x;x⁴/4|Evaluate the limit of (1 − cos x)/x² as x → 0=>1/2
+#Statistics and probability
+Statistics|M10.13|If every value rises by 5, the standard deviation;stays the same;rises by 5;doubles;rises by 25|What is the variance of the first n natural numbers?=>(n² − 1)/12
+Probability|M10.14 6|If P(A) = 0.3, then P(not A) is;0.7;0.3;1.3;0.09|Four letters go randomly into four envelopes. What is the chance that none is right?=>9/24 = 3/8
+@M12|12|Maths|NCERT Mathematics
+#Relations and functions
+Relations and functions|M11.2|A function that is one-one and onto is called;bijective;constant;even;periodic|How many onto functions go from a 4-element set to a 3-element set?=>36
+Inverse trigonometry|1 M11.3|sin⁻¹(1) equals;π/2;0;π;1|Evaluate tan⁻¹1 + tan⁻¹2 + tan⁻¹3=>π
+#Algebra
+Matrices|M10.3|A 2×3 matrix times a 3×4 matrix is;2×4;3×3;4×2;not defined|If A² = A, simplify (I + A)³ − 7A=>I
+Determinants|3|If two rows of a determinant are equal, its value is;0;1;−1;2|A is 3×3 with |A| = 4. Find |adj A|=>16, as |adj A| = |A|²
+#Calculus
+Continuity and differentiability|M11.12 1|The derivative of eˣ is;eˣ;x eˣ⁻¹;ln x;1/x|Differentiate xˣ=>xˣ(1 + ln x)
+Applications of derivatives|5|At a local maximum of a smooth function, f′ is;0;1;positive;infinite|A cone is inscribed in a sphere of radius R. What height gives the most volume?=>4R/3
+Integrals|5 2|∫ 1/x dx equals;ln|x| + C;x² + C;−1/x² + C;eˣ + C|Evaluate ∫ from 0 to π/2 of sin x/(sin x + cos x) dx=>π/4, by replacing x with π/2 − x
+Applications of integrals|7 M11.10|The area under y = x from 0 to 2 is;2;4;1;8|Find the area between y² = 4x and x² = 4y=>16/3
+Differential equations|7|The order of y″ + y = 0 is;2;1;0;3|Solve dy/dx + y = eˣ with y(0) = 0=>y = (eˣ − e⁻ˣ)/2
+#Vectors and 3D
+Vectors|M11.11 M11.3|If a · b = 0 for non-zero vectors, they are;perpendicular;parallel;equal;opposite|a, b, c are unit vectors with a + b + c = 0. Find a·b + b·c + c·a=>−3/2
+Three-dimensional geometry|10 M11.9|Direction cosines l, m, n satisfy;l² + m² + n² = 1;l + m + n = 1;lmn = 1;l = m = n|What angle do two diagonals of a cube make?=>cos⁻¹(1/3) ≈ 70.5°
+#Linear programming
+Linear programming|M11.5|An optimum of an LPP, if it exists, occurs at;a corner point;the centre;the origin always;any point|Maximise 3x + 4y with x + y ≤ 4, x + 3y ≤ 6, x, y ≥ 0=>13, at (3, 1)
+#Probability
+Probability|M11.14|If A and B are independent, P(A and B) is;P(A) P(B);P(A) + P(B);0;1|A disease affects 1% of people. A test is right 99% of the time. You test positive. What is the chance you have it?=>50%, by Bayes' theorem

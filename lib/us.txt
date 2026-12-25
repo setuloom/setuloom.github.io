@@ -1,0 +1,315 @@
+@uM6|6|Math|Common Core Grade 6|US|M
+#Ratios
+Ratios and unit rates||=M8.7
+Percent|1|=M8.8
+#Number system
+Dividing fractions||=M7.8
+Factors and multiples||=M7.11
+Negative numbers and the coordinate plane||=M6.10
+#Expressions and equations
+Expressions with variables|4|=M7.4
+One-step equations|6|=M7.15
+#Geometry and statistics
+Area, surface area and volume|3|=M6.6
+Statistical thinking|2|=M7.13
+@uM7|7|Math|Common Core Grade 7|US|M
+#Ratios
+Proportional relationships|uM6.1|=M8.10
+Percent applications|1 uM6.2|=M8.8
+#Number system
+Operations with rational numbers|uM6.5 uM6.3|=M7.10
+#Expressions and equations
+Equivalent expressions|3 uM6.6|=M8.6
+Two-step equations and inequalities|4 uM6.7|=M7.15
+#Geometry
+Scale drawings|1|=M8.7
+Circles, angles and volume|uM6.8|=M10.11
+#Statistics and probability
+Sampling|1 uM6.9|=E11.2
+Probability|1|=M9.7
+@uM8|8|Math|Common Core Grade 8|US|M
+#Number system
+Irrational numbers and roots|uM7.3|=M9.3
+Exponents and scientific notation|1|=M8.2
+#Expressions and functions
+Linear equations|uM7.5|=M8.13
+Systems of equations|3|=M10.3
+Functions and slope|3 uM7.1|=M9.2
+#Geometry
+Transformations and congruence|uM7.6|=M7.9
+Pythagorean theorem|1 6|=M8.9
+Volume of cylinders, cones, spheres|uM7.7 2|=M9.14
+#Statistics
+Scatter plots|5|=E11.6
+@uA1|9|Algebra 1|Common Core high school|US|M
+#Linear
+Linear functions and equations|uM8.5 uM8.3|=M9.2
+Systems and inequalities|1 uM8.4|=M11.5
+#Exponential and quadratic
+Exponential functions|uM8.2|A bank balance growing 5% a year is;exponential;linear;quadratic;constant|Which is larger after 30 days: $1 million, or 1 cent doubled daily?=>The cent. After 29 doublings it is over $5 million
+Polynomials and factoring|1|=M9.4
+Quadratic equations|4|=M10.4
+Quadratic functions|5|The vertex of y = (x − 2)² + 3 is;(2, 3);(−2, 3);(2, −3);(3, 2)|A ball's height is h = −16t² + 64t feet. How high does it go?=>64 feet, at t = 2
+#Statistics
+Data and regression|1 uM8.9|=M9.10
+@uG|10|Geometry|Common Core high school|US|M
+#Foundations
+Proof and logic|uM8.6|=M9.9
+Congruence|1|=M7.9
+Similarity|2 uM7.1|=M10.6
+#Right triangles and circles
+Right-triangle trigonometry|3 uM8.7|=M10.8
+Circles|2|=M10.10
+Coordinate geometry|uA1.1|=M10.7
+#Solids and chance
+Volume|3 uM8.8|=M10.12
+Conditional probability|uM7.9|=M12.13
+@uA2|11|Algebra 2|Common Core high school|US|M
+#Functions
+Polynomial functions|uA1.6 uA1.4|=M10.2
+Complex numbers|1|=M11.4
+Rational and radical functions|1|=M11.2
+Exponentials and logarithms|uA1.3|=iA.2
+Trigonometric functions|uG.4|=M11.3
+Sequences and series|uA1.3|=M11.8
+#Statistics
+Normal distribution and inference|uA1.7|=iA.15
+@uPC|12|AP Precalculus|AP units 1 to 3|US|M
+#Unit 1: polynomial and rational
+Rates of change and end behaviour|uA2.1|As x grows large, x³ − x²;grows without bound;falls to zero;becomes 1;repeats|Where does (x² − 4)/(x − 2) have a hole?=>At x = 2, where the height would be 4
+Rational functions and asymptotes|1 uA2.3|The horizontal asymptote of (3x + 1)/(x − 2) is;y = 3;y = 2;x = 2;y = 0|When does a rational function have a slant asymptote?=>When the top's degree is one more than the bottom's
+#Unit 2: exponential and logarithmic
+Exponential models|uA2.4 1|=iI.3
+Logarithms and inverses|3|=iA.2
+#Unit 3: trigonometric and polar
+Sinusoidal functions|uA2.5|The period of sin 2x is;π;2π;4π;2|A tide goes from 2 m to 8 m every 12 hours. Write a model=>5 + 3 cos(πt/6)
+Trigonometric identities and equations|5|=M12.2
+Polar coordinates|5|The polar equation r = 3 is a;circle;line;spiral;parabola|Write r = 2 cos θ in x and y=>(x − 1)² + y² = 1
+@uCB|12|AP Calculus AB and BC|AP units 1 to 10|US|M
+#Differential calculus
+Limits and continuity|uA2.3 uPC.1|=M11.12
+Differentiation basics|1|The derivative of sin x is;cos x;−cos x;−sin x;tan x|f(2) = 3, f′(2) = 4. Find the derivative of x f(x) at 2=>11, from 3 + 2 × 4
+Composite and implicit differentiation|2|=M12.5
+Contextual applications|3|If s is position, ds/dt is;velocity;acceleration;distance;force|A 10 ft ladder slides. Its foot moves out at 1 ft/s. How fast does the top fall when the foot is 6 ft out?=>3/4 ft/s
+Analytical applications|3|=M12.6
+#Integral calculus
+Integration and accumulation|2|=M12.7
+Differential equations|6 uA2.4|=M12.9
+Applications of integration|6|=M12.8
+#BC only
+Parametric, polar and vector functions|8 uPC.7|For x = t², y = t³, dy/dx is;3t/2;2t/3;3t²;2t|Find the area inside r = 2 sin θ=>π, as it is a circle of radius 1
+Infinite series|6|The geometric series ½ + ¼ + ⅛ + … sums to;1;2;½;infinity|Does the sum of 1/n converge?=>No. Grouped terms each exceed ½, so it grows without limit
+@uST|12|AP Statistics|Revised course, 5 units|US|M
+#Unit 1: data
+One-variable data|uA1.7|=M11.13
+Collecting data|1|=E11.2
+#Unit 2: probability
+Probability and random variables|uG.8|=M11.14
+Probability distributions|3 uA2.7|=iA.14
+#Unit 3: proportions
+Confidence intervals for proportions|4 2|A larger sample makes a confidence interval;narrower;wider;false;the same|52% support a law, margin 3 points. Is it a majority?=>Not shown. The interval runs from 49% to 55%
+Tests for proportions|5|=iI.11
+#Unit 4: means
+Inference for means|6|With small samples and unknown spread, use the;t-distribution;normal only;binomial;Poisson|Why pair before-and-after scores of the same students?=>It removes differences between people, so a small change shows
+#Unit 5: regression
+Regression analysis|1 uM8.9|=E11.6
+@uS6|6|Science|NGSS middle school: Earth|US|P
+#Earth and space
+Earth, Moon and Sun||=S7.12
+Plate tectonics|1|=G11.4
+Weather and climate|1|=H9.3
+#Matter
+Heat and particles||=S8.7
+#Living world
+Cells||=S9.2
+@uS7|7|Science|NGSS middle school: life|US|B
+#Living world
+Ecosystems|uS6.5|=S8.12
+Body systems|uS6.5|=S7.9
+Photosynthesis and respiration|1 uS6.5|=S7.10
+Heredity|uS6.5|=S10.8
+Natural selection|4 1|=B12.6
+@uS8|8|Science|NGSS middle school: physical|US|P
+#Matter
+Atoms and reactions|uS6.4|=S8.8
+#Physical world
+Forces and motion||=S9.6
+Energy|2 uS6.4|=S9.7
+Waves|3|=S9.10
+Electricity and magnetism|2|=S8.4
+@uB|9|Biology|NGSS high school|US|B
+#Living world
+Cells and membranes|uS6.5|=iB.12
+Photosynthesis and respiration|1 uS7.3|=B11.12
+DNA and proteins|1|=iB.30
+Inheritance|3 uS7.4|=B12.4
+Evolution|4 uS7.5|=iB.38
+Ecology|2 uS7.1|=B12.12
+@uC|10|Chemistry|NGSS high school|US|C
+#Matter
+Atomic structure|uS8.1|=S9.8
+Periodic trends|1|=C11.3
+Bonding|1|=C11.4
+Reactions and the mole|3|=C11.1
+Gases|4|=P11.12
+Acids and bases|4|=S10.2
+Nuclear change|1|=iP.22
+@uP|11|Physics|NGSS high school|US|P
+#Physical world
+Motion|uS8.2 uA1.1|=P11.2
+Forces|1|=P11.4
+Energy and momentum|2 uS8.3|=P11.5
+Electric circuits|3 uS8.5|=S10.11
+Waves and light|3 uS8.4|=P12.yds
+@uP1|12|AP Physics 1|AP units 1 to 8|US|P
+#Motion and force
+Kinematics|uP.1 uG.4|=P11.3
+Force and translational dynamics|1 uP.2|=P11.4
+#Energy and momentum
+Work, energy and power|2 uP.3|=P11.5
+Linear momentum|2|In every collision with no outside force, what is kept?;momentum;kinetic energy;speed;heat|A 2 kg cart at 3 m/s sticks to a 1 kg cart at rest. How much kinetic energy is lost?=>3 J, as the final speed is 2 m/s
+#Rotation
+Torque and rotational dynamics|2|Torque equals force times;lever arm;mass;speed;time|A 6 m beam of 20 kg rests on its ends. A 60 kg person stands 2 m from the left. What does the left end carry? Take g = 10=>500 N, from 100 + 400
+Energy and momentum of rotating systems|5 3 4|=P11.6
+#Oscillation and fluids
+Oscillations|3|=P11.13
+Fluids|2 3|=P11.9
+@uCh|12|AP Chemistry|AP units 1 to 9|US|C
+#Structure
+Atomic structure and properties|uC.1 uC.2|=C11.2
+Compound structure and properties|1 uC.3|=C11.4
+Properties of substances and mixtures|2|=C12.1
+#Change
+Chemical reactions|3 uC.4|=S10.1
+Kinetics|4|=C12.3
+Thermochemistry|4|=iC.13
+Equilibrium|5|=C11.6
+Acids and bases|7 uC.6|A buffer resists changes in;pH;colour;mass;volume|A weak acid is half neutralised. How does pH compare with pKa?=>They are equal
+Thermodynamics and electrochemistry|6 7|=C12.2
+@uBi|12|AP Biology|AP units 1 to 8|US|B
+#Cells
+Chemistry of life|uB.1 uC.3|=iB.1
+Cells|1|=B11.8
+Cellular energetics|2 uB.2|=B11.9
+Cell communication and cell cycle|2|=B11.10
+#Genetics and evolution
+Heredity|4 uB.4|=B12.4
+Gene expression and regulation|4 uB.3|=B12.5
+Natural selection|5 6 uB.5|=B12.6
+#Ecology
+Ecology|7 3 uB.6|=B12.11
+@uEn|12|AP Environmental Science|AP units 1 to 9|US|G
+#Living world
+Ecosystems|uB.6|=B12.12
+Biodiversity|1|=B12.13
+Populations|1|=G12.2
+#Earth and resources
+Earth systems and resources|1|=G11.9
+Land and water use|4|=H8.1
+Energy resources and consumption|4|A power source that is not renewable is;natural gas;wind;solar;hydro|A 1 kW solar panel runs at 20% of capacity. How much energy a year?=>About 1750 kWh, from 0.2 × 8760
+#Pollution and change
+Atmospheric pollution|6|=G12.17
+Aquatic and terrestrial pollution|5|=B12.8
+Global change|7 6|=iB.40
+@uCS|12|AP Computer Science A|Revised course, 4 units, Java|US|K
+#Unit 1: objects and methods
+Variables and types|uA1.1|In Java, 7 / 2 with ints gives;3;3.5;4;an error|What does (int)(Math.random() * 6) + 1 give?=>A whole number from 1 to 6
+Objects, methods and Strings|1|"java".substring(1, 3) gives;av;ja;ava;va|Why compare Strings with equals and not == ?=>== asks if they are the same object, equals compares the letters
+#Unit 2: selection and iteration
+Boolean logic|1|!(a && b) is the same as;!a || !b;!a && !b;a || b;a && b|Why does x != 0 && 10 / x > 1 never crash?=>If x is 0, the first test fails and the second is skipped
+Loops|3|=K11.6
+#Unit 3: classes
+Writing classes|2 3|=iK.11
+#Unit 4: collections
+Arrays and ArrayLists|4 2|The last index of an array of length n is;n − 1;n;0;n + 1|You remove items from an ArrayList in a forward loop and skip some. Why?=>Removing shifts later items left. Loop backwards instead
+2D arrays|6|For int[][] g = new int[3][5], g.length is;3;5;15;8|How do you visit a 2D array column by column?=>Put the column loop outside and the row loop inside
+Searching, sorting and recursion|6|=K12.6
+@uE|8|English Language Arts|Common Core skills, Grades 6 to 8|US|N
+#Reading
+Central idea and evidence||=N8.5
+Figurative language|1|=N8.7
+#Writing
+Grammar and sentences||=N8.2
+Argument writing|1 3|A claim must be supported by;evidence;volume;rhyme;length|What makes a counterclaim strengthen your essay?=>Meeting the best objection shows your claim survives it
+@uE2|12|English Language Arts|Common Core skills, Grades 9 to 12|US|N
+#Reading
+Close reading and theme|uE.1|=N10.8
+Rhetorical analysis|1 uE.4|An appeal to emotion is;pathos;logos;ethos;chronos|A doctor in a white coat sells tea. Which appeal is that?=>Ethos, borrowed authority
+Poetry|1 uE.2|=N12.8
+#Writing
+Argument and synthesis|2|=N12.5
+Research writing|4|=N12.4
+@uCi|8|Civics and US History|Middle school, state standards vary|US|L
+#Government
+The Constitution and three branches||The US Congress is the;legislative branch;executive branch;judicial branch;fourth branch|How can Congress pass a law the President rejects?=>By a two-thirds vote of both houses to override the veto
+The Bill of Rights|1|Free speech is protected by the;First Amendment;Second Amendment;Fifth Amendment;Tenth Amendment|Can a public school ever limit student speech?=>Yes, if it would seriously disrupt school, under Tinker v. Des Moines
+#Past
+Colonies and Revolution||The Declaration of Independence was adopted in;1776;1787;1492;1865|Why did “no taxation without representation” persuade colonists?=>They saw taxes set by a Parliament they did not elect as a loss of rights
+Civil War and Reconstruction|3 1|Slavery was abolished by the;13th Amendment;1st Amendment;19th Amendment;21st Amendment|Was the Emancipation Proclamation enough to end slavery?=>No. It covered only areas in rebellion, so an amendment was needed
+@uUS|11|AP US History|AP periods 1 to 9|US|Y
+#To 1848
+1491 to 1607: contact||The exchange of crops, animals and disease after 1492 is the;Columbian Exchange;Triangle Trade;Silk Road;Gold Rush|Why did disease hit Native peoples so hard?=>They had no earlier contact, so no immunity
+1607 to 1754: colonies|1|The first lasting English colony was;Jamestown;Plymouth;Boston;Roanoke|How did New England and Chesapeake colonies differ?=>Families and towns against tobacco, bound labour and spread farms
+1754 to 1800: revolution and republic|2 uCi.3|The Articles of Confederation were weak because Congress could not;tax;meet;write;declare war|Was the Constitution a democratic advance or a check on democracy?=>Both. It built on popular consent but filtered it through indirect elections
+1800 to 1848: a growing nation|3|The Louisiana Purchase was made in;1803;1776;1848;1861|How did the market revolution change family life?=>Work moved out of the home and ideas of separate spheres grew
+#1844 to 1945
+1844 to 1877: Civil War|4 uCi.4|The Civil War began in;1861;1848;1877;1898|Why did Reconstruction end?=>Northern will faded, violence spread, and the Compromise of 1877 withdrew troops
+1865 to 1898: the Gilded Age|5|Joining many firms to cut competition made a;trust;union;colony;strike|Robber barons or captains of industry?=>They cut costs and built industry, but used monopoly power and harsh labour
+1890 to 1945: reform, depression, war|6|The New Deal was led by;Franklin Roosevelt;Hoover;Wilson;Truman|Did the New Deal end the Depression?=>It eased it, but full recovery came with war spending
+#Since 1945
+1945 to 1980: Cold War and civil rights|7|Brown v. Board of Education ruled against;school segregation;income tax;voting;trade unions|Why did the civil rights movement gain ground in the 1950s and 60s?=>Mass action, court wins, television, and Cold War pressure on the US image
+1980 to now|8|The September 11 attacks were in;2001;1991;1989;2008|Compare the politics of the 1980s with the 1930s on the role of government=>The New Deal widened it, while Reagan's coalition sought to shrink it
+@uGo|12|AP US Government|AP units 1 to 5|US|L
+#Foundations
+Foundations of democracy|uCi.1|Splitting power between nation and states is;federalism;judicial review;pluralism;gerrymandering|How do Federalist 10 and Brutus 1 disagree?=>Madison says a large republic controls factions, Brutus says it grows distant and dangerous
+Branches of government|1|Courts gained judicial review in;Marbury v. Madison;Roe v. Wade;Plessy v. Ferguson;Baker v. Carr|Has the presidency outgrown the design?=>Executive orders and war powers grew, but courts, Congress and elections still limit it
+#Rights and participation
+Civil liberties and civil rights|2 uCi.2|Equal protection is in the;14th Amendment;1st Amendment;4th Amendment;10th Amendment|What does selective incorporation do?=>It applies most of the Bill of Rights to the states, right by right
+Political ideologies and beliefs|1|A poll's margin of error falls when the sample is;larger;smaller;older;local|Why can a poll of a million readers be wrong?=>They chose themselves, so they do not represent everyone
+Political participation|4|Drawing districts to favour a party is;gerrymandering;filibustering;lobbying;logrolling|Can a candidate win the presidency with fewer votes nationwide?=>Yes, as in 2000 and 2016, because the Electoral College decides
+@uWo|10|AP World History: Modern|AP units 1 to 9|US|Y
+#1200 to 1750
+The global tapestry||Song China chose officials by;examination;lottery;election;conquest|Why did Song China lead in invention?=>Trade, cities, printing and an educated state
+Networks of exchange|1|The Mali Empire grew rich on;gold and salt;silk;oil;tea|How did the Mongols both destroy and connect?=>Conquest killed many, yet safe routes spread goods, ideas and plague
+Land-based empires|1|=H8.2
+Transoceanic interconnections|2|In 1494, Spain and Portugal divided new lands by the Treaty of;Tordesillas;Versailles;Westphalia;Utrecht|How did silver from the Americas tie the world together?=>It bought Asian silk and porcelain, so one metal linked four continents
+#1750 to 1900
+Revolutions|4|The only successful large slave revolution was in;Haiti;Brazil;Cuba;Peru|Did Enlightenment ideas cause revolutions?=>They gave language and goals, but taxes, hunger and exclusion gave force
+Consequences of industrialisation|5|=H10.4
+#1900 to now
+Global conflict|6|World War I began in;1914;1939;1905;1918|Was any one power to blame for World War I?=>Historians differ. Alliances, militarism and rivalry spread a local crisis
+Cold War and decolonisation|7|=L12.1
+Globalisation|8|=L12.7
+@uMi|12|AP Microeconomics|AP units 1 to 6|US|E
+#Markets
+Basic economic concepts||=H9.8
+Supply and demand|1|=E11.12
+#Firms
+Production, cost and perfect competition|2|=E11.10
+Imperfect competition|3|=iE.9
+Factor markets|3|A firm hires workers until the wage equals;marginal revenue product;average cost;price;total cost|Why might a minimum wage raise employment under monopsony?=>The single buyer of labour had held wages and hiring below the competitive level
+Market failure and government|2|=iE.8
+@uMa|12|AP Macroeconomics|AP units 1 to 6|US|E
+#Basics
+Basic economic concepts||=E11.8
+Indicators and the business cycle|1|=E11.7
+#Policy
+National income and price determination|2|=E12.3
+Financial sector|2|=iE.14
+Long-run effects of policy|3 4|The long-run Phillips curve is;vertical;horizontal;upward;circular|Why might government borrowing slow private investment?=>It can push up interest rates, called crowding out
+#World
+Open economy|4|=E12.5
+@uPs|12|AP Psychology|AP units 1 to 5|US|B
+#Biological bases of behaviour
+Neurons and the brain|uB.1|=B11.18
+Sleep and sensation|1|Vivid dreams come mostly in;REM sleep;stage 1;deep sleep;waking|Why do you stop noticing a constant smell?=>Sensory adaptation lets the brain attend to change
+#Cognition
+Perception and thinking|2|Judging risk by how easily examples come to mind is the;availability heuristic;framing effect;placebo;halo effect|After plane-crash news people drive more. Is that safer?=>No. Driving is riskier per kilometre, but crashes on the news are easier to recall
+Memory|3|Repeating information to keep it is;rehearsal;priming;chunking;decay|Why does testing yourself beat rereading?=>Recall strengthens memory, while rereading only feels familiar
+#Development and learning
+Conditioning|3|Pavlov's dogs showed;classical conditioning;insight;imprinting;modelling|A child whines and gets a sweet. Who is being reinforced, and how?=>Both. The child by the sweet, the parent by the quiet
+Development|3|Knowing objects still exist when hidden is;object permanence;conservation;attachment;egocentrism|Is attachment style fixed for life?=>No. Early care matters, but later relationships can change it
+#Social psychology and personality
+Social influence|5|Milgram studied;obedience;memory;sleep;language|Why do more bystanders sometimes mean less help?=>Each feels less responsible and takes cues from others' inaction
+#Mental and physical health
+Health and disorders|1 7|A treatment that changes unhelpful thoughts is;cognitive therapy;surgery;hypnosis only;conditioning only|Why must drug trials use a placebo group?=>Improvement from expectation or time must be separated from the drug
