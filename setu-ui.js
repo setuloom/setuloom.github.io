@@ -1,7 +1,7 @@
 (function(){
 const S=SETU,$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),COL={3:"#f4b22c",4:"#ff9a3c",5:"#ff7f3a",6:"#f0476f",7:"#d45bc6",8:"#8f7bff",9:"#4fb4f5"};
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const T={en:{q:"Question",of:"of about",un:"Not sure yet",say:"Read aloud",stop:"Stop reading",thr:"Class",done:"Questions done",more:"Ask 5 more",again:"Next child",start:"Start here",none:"No gaps found. This child looks ready to join.",hold:"Probably held",reb:"To rebuild or check",wks:"weeks of new ideas",hi:"Answer whichever way feels right. There are no marks.",first:"The first plank to lay",check:"Check",and:"then"},
+const T={en:{q:"Question",of:"of about",un:"Not sure yet",say:"Read aloud",stop:"Stop reading",thr:"Class",done:"Questions done",more:"Ask 5 more",again:"Next child",start:"Start here",none:"No gaps found. This child looks ready to join.",hold:"Probably held",reb:"To rebuild or check",wks:"weeks of new ideas",hi:"Answer whichever way feels right. There are no marks.",first:"Start with",check:"Check",and:"then"},
 hi:{q:"सवाल",of:"/ लगभग",un:"अभी पक्का नहीं पता",say:"पढ़कर सुनाएँ",stop:"रोकें",thr:"कक्षा",done:"सवाल पूरे हुए",more:"5 और सवाल पूछें",again:"अगला बच्चा",start:"यहाँ से शुरू करें",none:"कोई कमी नहीं मिली। यह बच्चा कक्षा में बैठने के लिए तैयार लगता है।",hold:"शायद आता है",reb:"सीखना या जाँचना है",wks:"हफ़्तों के नए विचार",hi:"जो सही लगे वही चुनें। इसमें कोई अंक नहीं हैं।",first:"पहला कदम",check:"जाँच",and:"फिर"}};
 let lang="en",cs,ch,p,cur,lim=S.MAX,demo=null,days=5,plan,last=null;
 const t=k=>T[lang][k],nm=c=>lang==="hi"&&c.hi?c.hi[0]:c.n,qu=c=>lang==="hi"&&c.hi?{q:c.hi[1],o:c.hi[2]||c.o,l:"hi"}:{q:c.q,o:c.o,l:"en"};
@@ -29,7 +29,7 @@ $("sto").onchange=$("ssu").onchange=fresh;$("sla").onchange=$("saw").onchange=()
 $("sdy").onchange=e=>{days=+e.target.value;draw()};
 $("slg").onclick=e=>{const b=e.target.closest("button");if(!b)return;hush();lang=b.dataset.v;[...$("slg").children].forEach(x=>x.setAttribute("aria-pressed",x===b));draw()};
 /* an invented child, so a visitor can watch the finder work */
-function stopDemo(){clearTimeout(demo);demo=null;$("sdm").textContent="Watch an example child"}
+function stopDemo(){clearTimeout(demo);demo=null;$("sdm").textContent="Watch an example"}
 $("sdm").onclick=()=>{if(demo){stopDemo();return}$("sto").value="8";$("ssu").value="M";fresh();$("sla").value="5";$("saw").value="1";begin();const lost=new Set(["B6","B7"]);let g=1;while(g){g=0;cs.forEach(c=>{if(!lost.has(c.id)&&(c.cl>6||c.needs.some(k=>lost.has(k)))){lost.add(c.id);g=1}})}
   $("sdm").textContent="Stop the example";const go=()=>{if(cur<0){stopDemo();return}answer(lost.has(cs[cur].id)?(ch.asked()%3?"w":"u"):"r");demo=setTimeout(go,still?250:900)};demo=setTimeout(go,900)};
 const title=()=>`${$("ssu").selectedOptions[0].text} path to Class ${$("sto").value}`;
